@@ -1,0 +1,2697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Wardrobe - Learn English Clothes Vocabulary</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@300..700&display=swap');
+    
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background-color: #FFFDFD; /* Soft warm off-white */
+    }
+    h1, h2, h3, .font-display {
+      font-family: 'Fredoka', sans-serif;
+    }
+    .pastel-pink { background-color: #FFF0F2; }
+    .pastel-blue { background-color: #E6F4FE; }
+    .pastel-yellow { background-color: #FFFBEB; }
+    
+    .border-pastel-pink { border-color: #FFE1E6; }
+    .border-pastel-blue { border-color: #D0E9FC; }
+    .border-pastel-yellow { border-color: #FEF08A; }
+
+    /* Custom scrollbars */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FFF5F6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #FBCFE8;
+      border-radius: 6px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F472B6;
+    }
+
+    /* Flip Card Animation */
+    .perspective-1000 {
+      perspective: 1000px;
+    }
+    .transform-style-3d {
+      transform-style: preserve-3d;
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col text-slate-700 selection:bg-pink-100 pt-20">
+
+  <!-- TOP FIXED NAVIGATION BAR -->
+  <header class="bg-white/95 border-b border-pink-100 sticky top-0 z-50 shadow-sm backdrop-blur-sm fixed top-0 left-0 w-full">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo branded to The Wardrobe -->
+        <div class="flex items-center gap-3 cursor-pointer" onclick="navigateTo('home')">
+          <div class="w-12 h-12 rounded-2xl bg-pink-50 flex items-center justify-center border-2 border-pink-100 shadow-inner">
+            <svg class="w-7 h-7 text-pink-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 3h8a2 2 0 012 2v14a2 2 0 01-2 2H8a2 2 0 01-2-2V5a2 2 0 012-2z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18" />
+              <circle cx="10" cy="12" r="1" fill="currentColor"/>
+              <circle cx="14" cy="12" r="1" fill="currentColor"/>
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-2xl font-bold text-pink-500 tracking-tight">The Wardrobe</h1>
+            <p class="text-[10px] text-pink-400 font-bold tracking-widest uppercase -mt-1">English Clothes Academy</p>
+          </div>
+        </div>
+
+        <!-- Desktop Navigation Bar -->
+        <nav class="hidden lg:flex items-center gap-1">
+          <button onclick="navigateTo('home')" class="nav-btn px-4 py-2.5 rounded-2xl text-sm font-bold transition flex items-center gap-2 hover:bg-pink-50/50" data-page="home">
+            <i data-lucide="home" class="w-4 h-4"></i> Home
+          </button>
+          <button onclick="navigateTo('learn')" class="nav-btn px-4 py-2.5 rounded-2xl text-sm font-bold transition flex items-center gap-2 hover:bg-pink-50/50" data-page="learn">
+            <i data-lucide="book-open" class="w-4 h-4"></i> Learn Vocabulary
+          </button>
+          <button onclick="navigateTo('learned')" class="nav-btn px-4 py-2.5 rounded-2xl text-sm font-bold transition flex items-center gap-2 hover:bg-pink-50/50" data-page="learned">
+            <i data-lucide="check-circle" class="w-4 h-4"></i> Learned Words
+          </button>
+          <button onclick="navigateTo('quiz')" class="nav-btn px-4 py-2.5 rounded-2xl text-sm font-bold transition flex items-center gap-2 hover:bg-pink-50/50" data-page="quiz">
+            <i data-lucide="award" class="w-4 h-4"></i> Quiz
+          </button>
+          <button onclick="navigateTo('games')" class="nav-btn px-4 py-2.5 rounded-2xl text-sm font-bold transition flex items-center gap-2 hover:bg-pink-50/50" data-page="games">
+            <i data-lucide="gamepad-2" class="w-4 h-4"></i> Games
+          </button>
+          <button onclick="navigateTo('progress')" class="nav-btn px-4 py-2.5 rounded-2xl text-sm font-bold transition flex items-center gap-2 hover:bg-pink-50/50" data-page="progress">
+            <i data-lucide="bar-chart-2" class="w-4 h-4"></i> Progress
+          </button>
+        </nav>
+
+        <!-- Right Side Settings -->
+        <div class="flex items-center gap-2">
+          <button onclick="toggleAudio()" class="w-11 h-11 rounded-2xl bg-pink-50/50 hover:bg-pink-50 text-pink-500 flex items-center justify-center transition border border-pink-100" id="mute-btn" title="Toggle Sound Effects">
+            <i data-lucide="volume-2" class="w-5 h-5"></i>
+          </button>
+          <!-- Mobile Menu Button -->
+          <button onclick="toggleMobileMenu()" class="lg:hidden w-11 h-11 rounded-2xl bg-pink-50/50 hover:bg-pink-50 text-pink-500 flex items-center justify-center transition border border-pink-100">
+            <i data-lucide="menu" class="w-5 h-5" id="mobile-menu-icon"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white/95 border-t border-pink-100 absolute top-full left-0 w-full shadow-lg z-40 px-4 py-4 space-y-2 backdrop-blur-md">
+      <button onclick="navigateTo('home'); toggleMobileMenu()" class="w-full text-left px-4 py-3.5 rounded-2xl text-sm font-bold transition flex items-center gap-3 hover:bg-pink-50">
+        <i data-lucide="home" class="w-5 h-5 text-pink-400"></i> Home
+      </button>
+      <button onclick="navigateTo('learn'); toggleMobileMenu()" class="w-full text-left px-4 py-3.5 rounded-2xl text-sm font-bold transition flex items-center gap-3 hover:bg-pink-50">
+        <i data-lucide="book-open" class="w-5 h-5 text-pink-400"></i> Learn Vocabulary
+      </button>
+      <button onclick="navigateTo('learned'); toggleMobileMenu()" class="w-full text-left px-4 py-3.5 rounded-2xl text-sm font-bold transition flex items-center gap-3 hover:bg-pink-50">
+        <i data-lucide="check-circle" class="w-5 h-5 text-pink-400"></i> Learned Words
+      </button>
+      <button onclick="navigateTo('quiz'); toggleMobileMenu()" class="w-full text-left px-4 py-3.5 rounded-2xl text-sm font-bold transition flex items-center gap-3 hover:bg-pink-50">
+        <i data-lucide="award" class="w-5 h-5 text-pink-400"></i> Quiz
+      </button>
+      <button onclick="navigateTo('games'); toggleMobileMenu()" class="w-full text-left px-4 py-3.5 rounded-2xl text-sm font-bold transition flex items-center gap-3 hover:bg-pink-50">
+        <i data-lucide="gamepad-2" class="w-5 h-5 text-pink-400"></i> Games
+      </button>
+      <button onclick="navigateTo('progress'); toggleMobileMenu()" class="w-full text-left px-4 py-3.5 rounded-2xl text-sm font-bold transition flex items-center gap-3 hover:bg-pink-50">
+        <i data-lucide="bar-chart-2" class="w-5 h-5 text-pink-400"></i> Progress
+      </button>
+    </div>
+  </header>
+
+  <!-- Application Main Container -->
+  <main class="flex-grow max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8">
+    
+    <!-- ============================================== -->
+    <!-- SECTION 1: HOME PAGE -->
+    <!-- ============================================== -->
+    <section id="page-home" class="page-section space-y-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-gradient-to-br from-pink-50/30 to-pink-100/10 p-6 sm:p-10 rounded-[2.5rem] border border-pink-100/50">
+        <!-- Hero Text -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-pink-50 border border-pink-100 text-pink-500 font-semibold text-xs uppercase tracking-wider">
+            <span class="w-2.5 h-2.5 rounded-full bg-pink-400 animate-pulse"></span>
+            A2 English Vocabulary Builder
+          </div>
+          <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-800 leading-tight">
+            Step Inside <br><span class="text-pink-500">The Wardrobe</span>
+          </h2>
+          <p class="text-lg text-slate-500 max-w-xl leading-relaxed">
+            Discover, pronounce, and master exactly 50 clothing items with beautiful hand-crafted illustrations, professional synthesized voices, and 11 unique gaming activities.
+          </p>
+          <div class="flex flex-wrap gap-4 pt-2">
+            <button onclick="navigateTo('learn')" class="px-8 py-4 bg-pink-400 hover:bg-pink-500 text-white font-bold rounded-2xl shadow-lg shadow-pink-100 transition duration-300 transform hover:-translate-y-0.5 flex items-center gap-3">
+              <i data-lucide="play" class="w-5 h-5 fill-white"></i> Start Studying
+            </button>
+            <button onclick="navigateTo('games')" class="px-8 py-4 bg-sky-100 hover:bg-sky-200 text-sky-700 font-bold rounded-2xl transition duration-300 transform hover:-translate-y-0.5 flex items-center gap-3">
+              <i data-lucide="gamepad-2" class="w-5 h-5"></i> Games
+            </button>
+          </div>
+        </div>
+
+        <!-- Featured Cute Dynamic Clothing SVG -->
+        <div class="lg:col-span-5 flex justify-center w-full">
+          <div class="relative w-full max-w-md p-8 bg-white border-2 border-dashed border-pink-100 rounded-[2.5rem] flex flex-col items-center justify-center aspect-square shadow-sm overflow-hidden">
+            <!-- Dynamic Floating SVGs background -->
+            <div class="absolute inset-0 opacity-[0.03] pointer-events-none grid grid-cols-4 gap-4 p-4" id="home-floating-grid"></div>
+            <!-- Large Mascot / Main illustration -->
+            <div class="w-full max-w-[240px] aspect-square flex items-center justify-center z-10">
+              <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-md">
+                <!-- Gorgeous Dressing Cabinet/Wardrobe illustration -->
+                <rect x="20" y="10" width="60" height="78" rx="8" fill="#FFF0F2" stroke="#FDA4AF" stroke-width="2.5"/>
+                <!-- Top trim -->
+                <path d="M 15 10 Q 50 2 85 10 Z" fill="#FFE4E6" stroke="#FDA4AF" stroke-width="2" />
+                <line x1="50" y1="10" x2="50" y2="88" stroke="#FDA4AF" stroke-width="2.5"/>
+                <!-- Cute handles with little pink bows -->
+                <circle cx="44" cy="48" r="3" fill="#E11D48"/>
+                <circle cx="56" cy="48" r="3" fill="#E11D48"/>
+                <!-- Little stars or highlights -->
+                <path d="M 28 25 L 30 29 L 34 29 L 31 31 L 32 35 L 28 32 L 24 35 L 25 31 L 22 29 L 26 29 Z" fill="#FEF08A" opacity="0.8"/>
+                <path d="M 72 65 L 73 67 L 75 67 L 74 68 L 74 70 L 72 69 L 70 70 L 71 68 L 70 67 L 72 67 Z" fill="#E0F2FE" opacity="0.9"/>
+                <path d="M 25 88 L 25 94" stroke="#FDA4AF" stroke-width="4" stroke-linecap="round"/>
+                <path d="M 75 88 L 75 94" stroke="#FDA4AF" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="text-center mt-4 z-10">
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-pink-500 bg-pink-50 px-3 py-1 rounded-full border border-pink-100">Cozy &amp; Interactive</span>
+              <p class="text-xs text-slate-400 mt-2 font-bold uppercase tracking-wider">A highly visual English learning experience</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 2: LEARNING FLASHCARDS SECTION -->
+    <!-- ============================================== -->
+    <section id="page-learn" class="page-section hidden space-y-6">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+        <div>
+          <h2 class="text-3xl font-extrabold text-slate-800">Learn Clothing Words</h2>
+          <p class="text-slate-500">Listen to the natural voice and master the meaning of clothing terms.</p>
+        </div>
+        <div class="flex items-center gap-3 bg-pink-50/50 px-4 py-2 rounded-2xl border border-pink-100">
+          <span class="text-sm font-bold text-slate-600">Autoplay audio</span>
+          <button onclick="toggleAutoplay()" class="relative w-14 h-8 rounded-full transition bg-slate-200" id="autoplay-switch">
+            <span class="absolute top-1 left-1 w-6 h-6 rounded-full bg-white transition-all transform shadow-md" id="autoplay-knob"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Flashcard Interactive Display -->
+      <div class="max-w-4xl mx-auto bg-white border border-pink-100/60 rounded-[2.5rem] shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-12">
+        <!-- Visual Column -->
+        <div class="md:col-span-5 bg-gradient-to-br from-pink-50/50 to-pink-50/20 p-8 flex flex-col items-center justify-center border-b md:border-b-0 md:border-r border-pink-100/50">
+          <div class="w-full aspect-square max-w-[240px] bg-white rounded-[2rem] p-4 shadow-sm border border-pink-100/40 flex items-center justify-center transition hover:scale-105 duration-300" id="learn-img-container">
+            <!-- Dynamic clothing SVG inserted here -->
+          </div>
+          <div class="mt-4 text-center">
+            <span class="px-4 py-1 rounded-full bg-pink-50 border border-pink-100 text-xs font-bold text-pink-500 tracking-wider uppercase">Noun</span>
+          </div>
+        </div>
+
+        <!-- Content Column -->
+        <div class="md:col-span-7 p-8 sm:p-10 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex justify-between items-start">
+              <div>
+                <h3 class="text-4xl font-extrabold text-slate-800 tracking-tight" id="learn-word">Shirt</h3>
+                <div class="flex items-center gap-2 text-slate-500 mt-1">
+                  <span class="text-sm font-semibold text-pink-400">Easy Pronunciation:</span>
+                  <span class="text-sm font-bold px-2.5 py-0.5 bg-pink-50 border border-pink-100 rounded-lg text-pink-500" id="learn-pron">shurt</span>
+                </div>
+              </div>
+              <div class="flex gap-2">
+                <button onclick="speakCurrentWord()" class="w-12 h-12 rounded-2xl bg-pink-400 hover:bg-pink-500 text-white shadow-md shadow-pink-100 flex items-center justify-center transition-all transform active:scale-95" title="Listen to pronunciation">
+                  <i data-lucide="volume-2" class="w-6 h-6"></i>
+                </button>
+                <button onclick="speakCurrentWord()" class="w-10 h-10 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-500 flex items-center justify-center transition border border-slate-100" title="Replay">
+                  <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+
+            <hr class="border-pink-100/40">
+
+            <div class="space-y-2">
+              <span class="text-xs uppercase font-extrabold tracking-widest text-slate-400">Definition (A2 Level)</span>
+              <p class="text-slate-600 leading-relaxed text-base" id="learn-def">
+                A light piece of clothing for the upper body with buttons and sleeves.
+              </p>
+            </div>
+
+            <div class="space-y-2">
+              <span class="text-xs uppercase font-extrabold tracking-widest text-pink-400">Example Sentence</span>
+              <p class="text-slate-700 font-semibold italic border-l-4 border-pink-300 pl-3 py-2 bg-pink-50/20 rounded-r-2xl text-base" id="learn-ex">
+                "He wears a clean white shirt to work every day."
+              </p>
+            </div>
+          </div>
+
+          <div class="pt-4 border-t border-pink-100/40 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <!-- Learned Status Check -->
+            <button onclick="toggleWordLearnedCurrent()" class="w-full sm:w-auto px-6 py-3 border-2 rounded-2xl font-bold flex items-center justify-center gap-2 transition duration-200" id="learn-status-btn">
+              <i data-lucide="check-circle" class="w-5 h-5"></i>
+              <span>Mark as Learned</span>
+            </button>
+
+            <!-- Card Navigation -->
+            <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
+              <button onclick="prevWord()" class="w-12 h-12 rounded-2xl border border-pink-100 hover:bg-pink-50/50 text-pink-500 flex items-center justify-center transition-all">
+                <i data-lucide="chevron-left" class="w-6 h-6"></i>
+              </button>
+              <span class="text-sm font-bold text-slate-500 px-4 min-w-[80px] text-center" id="learn-progress-indicator">1 / 50</span>
+              <button onclick="nextWord()" class="w-12 h-12 rounded-2xl border border-pink-100 hover:bg-pink-50/50 text-pink-500 flex items-center justify-center transition-all">
+                <i data-lucide="chevron-right" class="w-6 h-6"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 3: LEARNED WORDS TRACKER -->
+    <!-- ============================================== -->
+    <section id="page-learned" class="page-section hidden space-y-6">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+        <div>
+          <h2 class="text-3xl font-extrabold text-slate-800">My Learned Words</h2>
+          <p class="text-slate-500">Track and review vocabulary you have successfully marked as learned.</p>
+        </div>
+        <button onclick="clearAllLearnedWords()" class="px-4 py-2 border border-pink-200 hover:bg-pink-50/50 text-pink-600 text-sm font-bold rounded-xl transition flex items-center gap-2">
+          <i data-lucide="trash-2" class="w-4 h-4"></i> Reset Progress
+        </button>
+      </div>
+
+      <!-- Quick Search inside Learned Words / Visual Dictionary -->
+      <div class="bg-white border border-pink-100 p-6 rounded-3xl shadow-sm flex flex-col md:flex-row gap-4 items-center">
+        <div class="relative w-full md:flex-grow">
+          <i data-lucide="search" class="absolute left-4 top-1/2 -translate-y-1/2 text-pink-400 w-5 h-5"></i>
+          <input type="text" id="search-input" oninput="handleSearch()" placeholder="Search from all 50 items instantly (e.g. boots, shirt, hat)..." class="w-full pl-12 pr-4 py-4 bg-pink-50/30 border border-pink-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-pink-400 focus:bg-white text-slate-800 font-medium transition duration-200">
+        </div>
+        <div class="flex items-center gap-2 w-full md:w-auto">
+          <select id="search-filter" onchange="handleSearch()" class="w-full md:w-48 bg-pink-50/40 border border-pink-100 rounded-2xl px-4 py-4 font-bold text-slate-600 focus:outline-none focus:ring-2 focus:ring-pink-400">
+            <option value="all">All Words (50)</option>
+            <option value="learned">Learned Only</option>
+            <option value="remaining">Remaining Only</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Grid layout of indicators and learned list -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Stats Sidebar -->
+        <div class="lg:col-span-4 bg-white border border-pink-100 rounded-3xl p-6 shadow-sm h-fit space-y-6">
+          <h3 class="text-xl font-bold text-slate-800">Quick Stats</h3>
+          
+          <div class="space-y-4">
+            <div class="flex justify-between text-sm font-bold">
+              <span class="text-slate-500">Words Learned</span>
+              <span class="text-pink-500" id="learned-stat-count">0 / 50</span>
+            </div>
+            <div class="w-full bg-pink-50 h-3 rounded-full overflow-hidden">
+              <div class="bg-pink-400 h-full transition-all duration-500" id="learned-stat-bar" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 pt-2">
+            <div class="pastel-pink p-4 rounded-2xl text-center border border-pastel-pink">
+              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block">Learned</span>
+              <span class="text-2xl font-extrabold text-pink-500 block mt-1" id="learned-stat-yes">0</span>
+            </div>
+            <div class="pastel-blue p-4 rounded-2xl text-center border border-pastel-blue">
+              <span class="text-xs font-bold text-slate-500 uppercase tracking-wider block">Remaining</span>
+              <span class="text-2xl font-extrabold text-sky-600 block mt-1" id="learned-stat-no">50</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Learned List -->
+        <div class="lg:col-span-8 bg-white border border-pink-100 rounded-3xl p-6 sm:p-8 shadow-sm">
+          <h3 class="text-xl font-bold text-slate-800 mb-6 flex items-center gap-2">
+            <i data-lucide="check-circle-2" class="text-pink-500 w-5 h-5"></i> Words List (<span id="learned-list-count">0</span>)
+          </h3>
+          
+          <!-- Empty State -->
+          <div id="learned-empty" class="text-center py-16 space-y-4">
+            <div class="w-20 h-20 rounded-[2rem] bg-pink-50/50 border border-dashed border-pink-200 flex items-center justify-center mx-auto text-pink-400">
+              <i data-lucide="archive" class="w-10 h-10"></i>
+            </div>
+            <div>
+              <p class="text-slate-700 font-bold">No words marked as learned yet</p>
+              <p class="text-sm text-slate-400 max-w-xs mx-auto mt-1">Start studying cards in the Learning section and tag them when understood!</p>
+            </div>
+            <button onclick="navigateTo('learn')" class="px-6 py-3 bg-pink-400 text-white font-bold rounded-xl shadow-md shadow-pink-100 hover:bg-pink-500 transition">
+              Go to Learn Section
+            </button>
+          </div>
+
+          <!-- Populated Grid -->
+          <div id="learned-grid" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <!-- Cards generated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 4: SEARCH PAGE (DICTIONARY) -->
+    <!-- ============================================== -->
+    <section id="page-search" class="page-section hidden space-y-6">
+      <div class="space-y-2">
+        <h2 class="text-3xl font-extrabold text-slate-800">Visual Directory</h2>
+        <p class="text-slate-500">Browse the detailed educational illustrations and listen to pronunciations.</p>
+      </div>
+
+      <!-- Grid of Words -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4" id="search-results-grid">
+        <!-- Dynmically generated cards with simple visual design -->
+      </div>
+
+      <div id="search-no-results" class="hidden text-center py-16 bg-white rounded-3xl border border-pink-100">
+        <p class="text-slate-400 font-bold text-lg">No clothing words found matching your search.</p>
+        <p class="text-sm text-slate-300 mt-1">Try searching for other words like "dress", "hat" or "boots".</p>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 5: QUIZZES SECTION -->
+    <!-- ============================================== -->
+    <section id="page-quiz" class="page-section hidden space-y-6">
+      <div class="space-y-2">
+        <h2 class="text-3xl font-extrabold text-slate-800">English Level Quizzes</h2>
+        <p class="text-slate-500">Pass these 5 progressive quizzes to unlock clothing mastery.</p>
+      </div>
+
+      <!-- Quiz Selector / Lock System View -->
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-4" id="quiz-level-selector">
+        <!-- 5 levels will be generated dynamically -->
+      </div>
+
+      <!-- Dynamic Active Quiz Interface -->
+      <div id="quiz-active-panel" class="hidden max-w-3xl mx-auto bg-white border border-pink-100 rounded-[2rem] shadow-sm overflow-hidden">
+        <!-- Progress Bar & State Header -->
+        <div class="bg-pink-50/50 border-b border-pink-100/60 p-4 sm:px-6 flex justify-between items-center">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-pink-500" id="quiz-level-tag">Quiz Level 1</span>
+            <h3 class="text-lg font-bold text-slate-800" id="quiz-title-tag">Easy: Image to Word</h3>
+          </div>
+          <div class="text-right">
+            <span class="text-sm font-extrabold text-slate-500" id="quiz-progress-text">Question 1 of 10</span>
+          </div>
+        </div>
+
+        <div class="w-full bg-slate-100 h-1">
+          <div class="bg-pink-400 h-full transition-all duration-300" id="quiz-progress-bar" style="width: 10%"></div>
+        </div>
+
+        <!-- Question Body Area -->
+        <div class="p-6 sm:p-8 space-y-6">
+          <div class="text-center space-y-4">
+            <!-- Graphic/Image Question component (for Easy / Mixed) -->
+            <div id="quiz-img-wrapper" class="w-48 h-48 bg-pink-50/20 border border-pink-100/40 rounded-3xl mx-auto p-4 flex items-center justify-center">
+              <!-- Dynamically rendered visual -->
+            </div>
+            
+            <p class="text-xl sm:text-2xl font-extrabold text-slate-800" id="quiz-prompt">
+              Which clothing item is this?
+            </p>
+          </div>
+
+          <!-- Answer Options (Grid) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4" id="quiz-options-container">
+            <!-- Buttons dynamically generated -->
+          </div>
+
+          <!-- Inline Feedback Message block -->
+          <div id="quiz-feedback-banner" class="hidden p-4 rounded-2xl text-center font-bold text-sm transition">
+            Feedback Text Here
+          </div>
+
+          <!-- Next Button / Footer -->
+          <div class="flex justify-end pt-4 border-t border-pink-100/30">
+            <button id="quiz-next-btn" disabled onclick="handleQuizNext()" class="px-6 py-3 bg-slate-100 text-slate-400 disabled:opacity-50 disabled:cursor-not-allowed font-bold rounded-xl flex items-center gap-2 transition">
+              Next Question <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quiz Completed Score Screen -->
+      <div id="quiz-score-panel" class="hidden max-w-xl mx-auto bg-white border border-pink-100 rounded-[2.5rem] p-8 text-center space-y-6">
+        <div class="w-24 h-24 rounded-full bg-amber-50 border-2 border-amber-200 flex items-center justify-center mx-auto text-amber-500">
+          <i data-lucide="trophy" class="w-12 h-12"></i>
+        </div>
+        <div class="space-y-2">
+          <h3 class="text-3xl font-extrabold text-slate-800">Quiz Completed!</h3>
+          <p class="text-slate-500 font-medium" id="quiz-score-msg">Fantastic! You did an amazing job.</p>
+        </div>
+
+        <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 grid grid-cols-2 gap-4">
+          <div>
+            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest block">Your Score</span>
+            <span class="text-3xl font-extrabold text-slate-800 mt-1 block" id="quiz-score-fraction">8 / 10</span>
+          </div>
+          <div>
+            <span class="text-xs font-bold text-slate-400 uppercase tracking-widest block">Percentage</span>
+            <span class="text-3xl font-extrabold text-pink-500 mt-1 block" id="quiz-score-percent">80%</span>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3 pt-4 justify-center">
+          <button onclick="restartQuiz()" class="px-6 py-3 bg-pink-400 hover:bg-pink-500 text-white font-bold rounded-xl transition flex items-center justify-center gap-2 shadow-md shadow-pink-100">
+            <i data-lucide="refresh-cw" class="w-4 h-4"></i> Play Again
+          </button>
+          <button onclick="navigateTo('quiz')" class="px-6 py-3 bg-slate-100 text-slate-700 font-bold rounded-xl hover:bg-slate-200 transition flex items-center justify-center gap-2 border border-slate-200">
+            Back to Levels
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 6: GAMES ARCADE -->
+    <!-- ============================================== -->
+    <section id="page-games" class="page-section hidden space-y-6">
+      <div class="space-y-2">
+        <h2 class="text-3xl font-extrabold text-slate-800">Clothes Vocabulary Games</h2>
+        <p class="text-slate-500">Play interactive games to practice spelling and recognition of all 50 words.</p>
+      </div>
+
+      <!-- Games Directory Layout -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="games-directory">
+        <!-- Game Card 1 -->
+        <div class="bg-white border border-pink-100/50 hover:border-pink-200 rounded-[2rem] p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-pink-50 flex items-center justify-center text-pink-500 border border-pink-100">
+              <i data-lucide="image" class="w-7 h-7"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-slate-800">Visual Matching</h3>
+              <p class="text-sm text-slate-500 mt-1">Match 4 illustrations with their correct vocabulary terms.</p>
+            </div>
+          </div>
+          <button onclick="startGame(1)" class="w-full mt-6 py-3 bg-pink-50 hover:bg-pink-400 hover:text-white text-pink-600 font-bold rounded-xl border border-pink-100 transition">
+            Play Game
+          </button>
+        </div>
+
+        <!-- Game Card 2 -->
+        <div class="bg-white border border-sky-100/50 hover:border-sky-200 rounded-[2rem] p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-sky-50 flex items-center justify-center text-sky-500 border border-sky-100">
+              <i data-lucide="layers" class="w-7 h-7"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-slate-800">Memory Card Matching</h3>
+              <p class="text-sm text-slate-500 mt-1">Test your recall! Find matching pairs of words and items.</p>
+            </div>
+          </div>
+          <button onclick="startGame(2)" class="w-full mt-6 py-3 bg-sky-50 hover:bg-sky-400 hover:text-white text-sky-600 font-bold rounded-xl border border-sky-100 transition">
+            Play Game
+          </button>
+        </div>
+
+        <!-- Game Card 3 -->
+        <div class="bg-white border border-amber-100/50 hover:border-amber-200 rounded-[2rem] p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-amber-50 flex items-center justify-center text-amber-500 border border-amber-100">
+              <i data-lucide="help-circle" class="w-7 h-7"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-slate-800">Guess the Picture</h3>
+              <p class="text-sm text-slate-500 mt-1">Type the name of the clothing item displayed on the screen.</p>
+            </div>
+          </div>
+          <button onclick="startGame(3)" class="w-full mt-6 py-3 bg-amber-50 hover:bg-amber-400 hover:text-white text-amber-600 font-bold rounded-xl border border-amber-100 transition">
+            Play Game
+          </button>
+        </div>
+
+        <!-- Game Card 4 -->
+        <div class="bg-white border border-pink-100/50 hover:border-pink-200 rounded-[2rem] p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-pink-50 flex items-center justify-center text-pink-500 border border-pink-150">
+              <i data-lucide="shuffle" class="w-7 h-7"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-slate-800">Word Unscrambler</h3>
+              <p class="text-sm text-slate-500 mt-1">Rearrange letters back to their correct spelling sequence.</p>
+            </div>
+          </div>
+          <button onclick="startGame(4)" class="w-full mt-6 py-3 bg-pink-50 hover:bg-pink-400 hover:text-white text-pink-600 font-bold rounded-xl border border-pink-100 transition">
+            Play Game
+          </button>
+        </div>
+
+        <!-- Game Card 5 -->
+        <div class="bg-white border border-sky-100/50 hover:border-sky-200 rounded-[2rem] p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-sky-50 flex items-center justify-center text-sky-500 border border-sky-150">
+              <i data-lucide="move" class="w-7 h-7"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-slate-800">Drag &amp; Drop Match</h3>
+              <p class="text-sm text-slate-500 mt-1">Connect the visual assets with correct tags in order.</p>
+            </div>
+          </div>
+          <button onclick="startGame(5)" class="w-full mt-6 py-3 bg-sky-50 hover:bg-sky-400 hover:text-white text-sky-600 font-bold rounded-xl border border-sky-100 transition">
+            Play Game
+          </button>
+        </div>
+
+        <!-- Game Card 6 -->
+        <div class="bg-white border border-amber-100/50 hover:border-amber-200 rounded-[2rem] p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition">
+          <div class="space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-amber-50 flex items-center justify-center text-amber-500 border border-amber-150">
+              <i data-lucide="file-text" class="w-7 h-7"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-bold text-slate-800">Choose the Definition</h3>
+              <p class="text-sm text-slate-500 mt-1">Listen to pronunciation and select the exact meaning.</p>
+            </div>
+          </div>
+          <button onclick="startGame(6)" class="w-full mt-6 py-3 bg-amber-50 hover:bg-amber-400 hover:text-white text-amber-600 font-bold rounded-xl border border-amber-100 transition">
+            Play Game
+          </button>
+        </div>
+      </div>
+
+      <!-- Active Game Frame Section -->
+      <div id="game-active-panel" class="hidden max-w-3xl mx-auto bg-white border border-pink-100 rounded-[2rem] shadow-sm overflow-hidden">
+        <div class="bg-pink-50/50 border-b border-pink-100/50 px-6 py-4 flex justify-between items-center">
+          <div class="flex items-center gap-3">
+            <button onclick="exitGame()" class="p-2 hover:bg-pink-50 text-pink-500 rounded-xl transition" title="Go back to games list">
+              <i data-lucide="arrow-left" class="w-5 h-5"></i>
+            </button>
+            <h3 class="text-lg font-bold text-slate-800" id="game-title">Visual Matching</h3>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="text-sm font-bold text-slate-500">Score: <strong class="text-pink-500" id="game-score">0</strong></span>
+            <span class="text-sm font-bold text-slate-500" id="game-progress">Round 1/10</span>
+          </div>
+        </div>
+
+        <!-- Screen Playable Container -->
+        <div class="p-6 sm:p-8" id="game-play-area">
+          <!-- Populated by game script -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================== -->
+    <!-- SECTION 7: PROGRESS & STATISTICS -->
+    <!-- ============================================== -->
+    <section id="page-progress" class="page-section hidden space-y-6">
+      <div class="space-y-2">
+        <h2 class="text-3xl font-extrabold text-slate-800">My Study Progress</h2>
+        <p class="text-slate-500">View your vocabulary statistics, achievements, and completion metrics.</p>
+      </div>
+
+      <!-- Detailed statistics layout -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white border border-pink-100 p-6 rounded-3xl shadow-sm text-center space-y-2">
+          <div class="w-12 h-12 rounded-2xl bg-pink-50 flex items-center justify-center text-pink-500 mx-auto">
+            <i data-lucide="check-circle" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-sm font-bold text-slate-400 uppercase tracking-widest">Vocabulary Learned</h3>
+          <p class="text-4xl font-extrabold text-slate-800" id="prog-stat-learned">0 / 50</p>
+          <p class="text-xs text-slate-400">Marked as completed inside cards.</p>
+        </div>
+
+        <div class="bg-white border border-pink-100 p-6 rounded-3xl shadow-sm text-center space-y-2">
+          <div class="w-12 h-12 rounded-2xl bg-sky-50 flex items-center justify-center text-sky-500 mx-auto">
+            <i data-lucide="lock-open" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-sm font-bold text-slate-400 uppercase tracking-widest">Quizzes Completed</h3>
+          <p class="text-4xl font-extrabold text-slate-800" id="prog-stat-quizzes">1 / 5</p>
+          <p class="text-xs text-slate-400">Pass level questions to unlock more.</p>
+        </div>
+
+        <div class="bg-white border border-pink-100 p-6 rounded-3xl shadow-sm text-center space-y-2">
+          <div class="w-12 h-12 rounded-2xl bg-amber-50 flex items-center justify-center text-amber-500 mx-auto">
+            <i data-lucide="trophy" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-sm font-bold text-slate-400 uppercase tracking-widest">Mastery Level</h3>
+          <p class="text-4xl font-extrabold text-pink-500" id="prog-stat-mastery">0%</p>
+          <p class="text-xs text-slate-400">Combined study score rating.</p>
+        </div>
+      </div>
+
+      <!-- Achievement List -->
+      <div class="bg-white border border-pink-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
+        <h3 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+          <i data-lucide="award" class="text-pink-500 w-5 h-5"></i> Study Achievements
+        </h3>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Achievement 1 -->
+          <div class="p-4 border rounded-2xl flex items-center gap-4 transition" id="achieve-1">
+            <div class="p-3 rounded-2xl bg-slate-100 text-slate-400 transition" id="achieve-icon-1">
+              <i data-lucide="shield" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-800">First Steps</h4>
+              <p class="text-xs text-slate-400">Mark at least 1 word as learned.</p>
+            </div>
+          </div>
+
+          <!-- Achievement 2 -->
+          <div class="p-4 border rounded-2xl flex items-center gap-4 transition" id="achieve-2">
+            <div class="p-3 rounded-2xl bg-slate-100 text-slate-400 transition" id="achieve-icon-2">
+              <i data-lucide="shield-check" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-800">Fashion Explorer</h4>
+              <p class="text-xs text-slate-400">Mark 25 words as learned.</p>
+            </div>
+          </div>
+
+          <!-- Achievement 3 -->
+          <div class="p-4 border rounded-2xl flex items-center gap-4 transition" id="achieve-3">
+            <div class="p-3 rounded-2xl bg-slate-100 text-slate-400 transition" id="achieve-icon-3">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-800">Wardrobe Master</h4>
+              <p class="text-xs text-slate-400">Mark all 50 words as learned!</p>
+            </div>
+          </div>
+
+          <!-- Achievement 4 -->
+          <div class="p-4 border rounded-2xl flex items-center gap-4 transition" id="achieve-4">
+            <div class="p-3 rounded-2xl bg-slate-100 text-slate-400 transition" id="achieve-icon-4">
+              <i data-lucide="flame" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-800">Trivia Champion</h4>
+              <p class="text-xs text-slate-400">Unlock Level 5 Quiz challenge.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="bg-white border-t border-pink-100 mt-12 py-8 text-center text-slate-400 text-sm">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-pink-500">The Wardrobe</span>
+        <span>&copy; 2026. Made with love for English studying.</span>
+      </div>
+      <div class="flex gap-4 font-bold text-pink-400">
+        <a onclick="navigateTo('home')" class="hover:text-pink-500 cursor-pointer">Home</a>
+        <a onclick="navigateTo('learn')" class="hover:text-pink-500 cursor-pointer">Learn</a>
+        <a onclick="navigateTo('quiz')" class="hover:text-pink-500 cursor-pointer">Quizzes</a>
+        <a onclick="navigateTo('games')" class="hover:text-pink-500 cursor-pointer">Games</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- System Speech Voice Indicator Tooltip (Diagnostic) -->
+  <div id="voice-info-pill" class="fixed bottom-4 right-4 bg-pink-600/90 text-white text-xs px-3 py-1.5 rounded-full pointer-events-none shadow-md hidden">
+    Voice initialized
+  </div>
+
+  <!-- Audio Context Synthesizer and Master JavaScript Data -->
+  <script>
+    // ==============================================
+    // APPLICATION GLOBAL STATE
+    // ==============================================
+    let state = {
+      currentPage: 'home',
+      currentLearnIndex: 0,
+      learnedWords: new Set(),
+      autoplayAudio: false,
+      
+      // Quizzes State
+      currentQuizLevel: 1,
+      unlockedQuizzes: [1], 
+      activeQuizIndex: 0,
+      activeQuizQuestions: [],
+      quizAnswersSelected: [],
+      quizScore: 0,
+      isQuizAnswered: false,
+
+      // Games State
+      activeGameId: null,
+      gameScore: 0,
+      gameRound: 1,
+      gameMaxRounds: 10,
+      gameData: null 
+    };
+
+    // ==============================================
+    // SOUND EFFECTS (Web Audio API)
+    // ==============================================
+    let audioEnabled = true;
+    const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+    function toggleAudio() {
+      audioEnabled = !audioEnabled;
+      const btn = document.getElementById('mute-btn');
+      if (audioEnabled) {
+        btn.innerHTML = `<i data-lucide="volume-2" class="w-5 h-5"></i>`;
+        playBeep(600, 0.05);
+      } else {
+        btn.innerHTML = `<i data-lucide="volume-x" class="w-5 h-5"></i>`;
+      }
+      lucide.createIcons();
+    }
+
+    function playBeep(freq, duration, type = 'sine') {
+      if (!audioEnabled) return;
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + duration);
+    }
+
+    function playSoundCorrect() {
+      playBeep(523.25, 0.15); // C5
+      setTimeout(() => playBeep(659.25, 0.25), 100); // E5
+    }
+
+    // Wrap navigateTo & simple buttons with a general click synthesiser sound
+    function playClick() {
+      playBeep(800, 0.04);
+    }
+
+    function playSoundWrong() {
+      playBeep(220, 0.2, 'sawtooth'); // A3
+    }
+
+    function playSoundSuccess() {
+      playBeep(440, 0.1);
+      setTimeout(() => playBeep(554.37, 0.1), 100);
+      setTimeout(() => playBeep(659.25, 0.1), 200);
+      setTimeout(() => playBeep(880, 0.4), 300);
+    }
+
+    // ==============================================
+    // VOCABULARY DATABASE (EXACTLY 50 CLOTHES WORDS)
+    // ==============================================
+    const clothesDatabase = [
+      { id: 1, word: "Shirt", pron: "shurt", def: "A light piece of clothing for the upper body with buttons and sleeves.", ex: "He wears a clean white shirt to work every day.", hue: 345 },
+      { id: 2, word: "T-shirt", pron: "tee-shurt", def: "An informal soft cotton top with short sleeves and no collar.", ex: "I wear a cool green T-shirt in summer.", hue: 195 },
+      { id: 3, word: "Jeans", pron: "jeenz", def: "Strong trousers made of blue cotton denim cloth.", ex: "Blue jeans are very popular all over the world.", hue: 215 },
+      { id: 4, word: "Trousers", pron: "trou-zurz", def: "A clothing item that covers both legs separately from waste to ankles.", ex: "He wears smart grey trousers with his jacket.", hue: 205 },
+      { id: 5, word: "Jacket", pron: "jak-it", def: "A short, light coat that you wear to keep warm.", ex: "Put on your brown jacket, it is windy outside.", hue: 30 },
+      { id: 6, word: "Coat", pron: "koht", def: "A long, heavy clothing item worn over other clothes to protect from cold.", ex: "You need a thick winter coat when it snows.", hue: 15 },
+      { id: 7, word: "Dress", pron: "dres", def: "A one-piece clothing item for girls or women that covers the body and hangs over the legs.", ex: "She wore a beautiful pink dress to the family party.", hue: 335 },
+      { id: 8, word: "Skirt", pron: "skurt", def: "A clothing item worn by girls or women that hangs down from the waist.", ex: "Her yellow skirt matches her white top perfectly.", hue: 45 },
+      { id: 9, word: "Sweater", pron: "swet-ur", def: "A warm knitted piece of clothing with long sleeves for the upper body.", ex: "My grandmother knitted this warm wool sweater for me.", hue: 275 },
+      { id: 10, word: "Socks", pron: "soks", def: "Soft footwear items that cover your feet and ankles inside shoes.", ex: "Always wear clean socks to keep your feet dry.", hue: 135 },
+      { id: 11, word: "Shoes", pron: "shooz", def: "Strong outer coverings for your feet, usually made of leather.", ex: "Please clean your dirty shoes before entering the house.", hue: 25 },
+      { id: 12, word: "Sneakers", pron: "snee-kurz", def: "Soft comfortable shoes designed for running or sports.", ex: "I wear light sneakers when I run in the park.", hue: 185 },
+      { id: 13, word: "Boots", pron: "boots", def: "Strong heavy shoes that cover your feet and lower legs from rain or mud.", ex: "She wears shiny red rain boots on wet days.", hue: 350 },
+      { id: 14, word: "Sandals", pron: "san-dulz", def: "Light open shoes with straps that you wear in hot weather.", ex: "We wear comfortable leather sandals on the beach.", hue: 35 },
+      { id: 15, word: "Hat", pron: "hat", def: "A covering for your head worn for warmth or to block the bright sun.", ex: "He wears a straw hat to protect his face from the sun.", hue: 40 },
+      { id: 16, word: "Cap", pron: "kap", def: "A light, tight hat with a curved flat part in front.", ex: "He wears a baseball cap during sports practice.", hue: 225 },
+      { id: 17, word: "Scarf", pron: "skahrf", def: "A long piece of soft cloth worn around your neck to stay warm.", ex: "Tie this soft green scarf tightly around your neck.", hue: 155 },
+      { id: 18, word: "Gloves", pron: "gluvz", def: "Warm covers for your hands with separate spaces for each finger.", ex: "Wear thick wool gloves when building a snowman.", hue: 10 },
+      { id: 19, word: "Belt", pron: "belt", def: "A narrow band of leather worn around the waist to hold trousers up.", ex: "He tightened his black leather belt around his trousers.", hue: 20 },
+      { id: 20, word: "Pyjamas", pron: "puh-jah-muz", def: "A soft, loose set of shirt and trousers worn for sleeping.", ex: "I put on my comfortable blue pyjamas before going to bed.", hue: 220 },
+      { id: 21, word: "Raincoat", pron: "rayn-koht", def: "A waterproof plastic coat that protects you from getting wet.", ex: "Bring your yellow raincoat, it is starting to rain.", hue: 50 },
+      { id: 22, word: "Swimsuit", pron: "swim-soot", def: "A special piece of clothing you wear for swimming in a pool.", ex: "She packed her swimsuit for the summer holiday.", hue: 315 },
+      { id: 23, word: "Shorts", pron: "short-ts", def: "Short trousers that end at or above your knees for hot weather.", ex: "Boys wear light shorts when playing football.", hue: 95 },
+      { id: 24, word: "Tie", pron: "ty", def: "A long, narrow strip of decorative cloth tied around the shirt collar.", ex: "Men wear a smart silk tie for formal business meetings.", hue: 345 },
+      { id: 25, word: "Slippers", pron: "slip-urz", def: "Soft, warm, light shoes that you only wear inside your house.", ex: "My feet feel cozy in my soft wool slippers.", hue: 115 },
+      { id: 26, word: "Blouse", pron: "blouz", def: "A smart clothing item like a shirt, worn by girls or women.", ex: "She wore an elegant white silk blouse to her interview.", hue: 325 },
+      { id: 27, word: "Cardigan", pron: "kar-di-gun", def: "A knitted wool sweater that opens at the front like a jacket.", ex: "She buttoned up her grey cardigan when the room got cold.", hue: 245 },
+      { id: 28, word: "Vest", pron: "vest", def: "A sleeveless clothing item worn over a shirt or under a jacket.", ex: "The waiter wore a black vest over his white shirt.", hue: 270 },
+      { id: 29, word: "Suit", pron: "soot", fill: "#FFF", def: "A matching set of a jacket and trousers made of the same cloth.", ex: "He looks very professional in his new dark blue suit.", hue: 210 },
+      { id: 30, word: "Hoodie", pron: "hoo-dee", def: "A comfortable cotton sweatshirt with a hood to cover your head.", ex: "I like wearing a warm, loose hoodie on lazy Sundays.", hue: 175 },
+      { id: 31, word: "Beanie", pron: "bee-nee", def: "A small, soft, stretchy wool hat that fits closely on your head.", ex: "Put on your grey beanie to keep your ears warm.", hue: 255 },
+      { id: 32, word: "Mittens", pron: "mit-unz", def: "Warm covers for your hands with one part for thumb and one for fingers.", ex: "Small children find warm mittens easier to wear than gloves.", hue: 5 },
+      { id: 33, word: "Bathrobe", pron: "bath-rohb", def: "A loose, soft robe worn before or after taking a bath or shower.", ex: "She wrapped her warm white bathrobe after a shower.", hue: 165 },
+      { id: 34, word: "Overalls", pron: "oh-vur-awlz", def: "Heavy trousers with a top part covering your chest, held up by straps.", ex: "The farmer wore strong blue denim overalls to work.", hue: 200 },
+      { id: 35, word: "Uniform", pron: "yoo-ni-form", def: "Special clothes that all students or workers wear to look the same.", ex: "All children must wear the official school uniform.", hue: 235 },
+      { id: 36, word: "Stockings", pron: "stok-ingz", def: "Thin, stretchy clothing items that cover your legs and feet closely.", ex: "She wears black stockings under her warm winter skirt.", hue: 285 },
+      { id: 37, word: "Apron", pron: "ay-prun", def: "A cloth piece worn over your clothes to protect them while cooking.", ex: "Put on your kitchen apron so you do not get flour on your shirt.", hue: 38 },
+      { id: 38, word: "Bowtie", pron: "boh-ty", def: "A special small tie shaped like a butterfly or a ribbon bow.", ex: "The groom wore an elegant black bowtie at his wedding.", hue: 350 },
+      { id: 39, word: "Tights", pron: "tyts", def: "A very tight piece of clothing covering the legs from waist to feet.", ex: "Girls wear warm cotton tights under dresses in winter.", hue: 305 },
+      { id: 40, word: "Tracksuit", pron: "trak-soot", def: "A matching set of loose jacket and trousers worn for exercising.", ex: "The athlete wore a green tracksuit during training.", hue: 150 },
+      { id: 41, word: "Ear-muffs", pron: "eer-mufs", def: "Soft fabric pads connected by a band to keep your ears warm.", ex: "Pink fluffy ear-muffs are popular with children in winter.", hue: 320 },
+      { id: 42, word: "High-heels", pron: "hy-heelz", def: "Women's shoes with tall, narrow heels to make them look taller.", ex: "She wore beautiful black high-heels to the opera.", hue: 340 },
+      { id: 43, word: "Wellington-boots", pron: "wel-ing-tun-boots", def: "Waterproof rubber boots worn for walking through deep mud.", ex: "We wore wellington-boots to splash in water puddles.", hue: 125 },
+      { id: 44, word: "Leggings", pron: "leg-ingz", def: "Very tight, soft trousers made of stretchy material.", ex: "She wears comfortable black leggings for yoga class.", hue: 295 },
+      { id: 45, word: "Polo-shirt", pron: "poh-loh-shurt", def: "A casual collar shirt with a few buttons at the neck.", ex: "The tennis player wore a white polo-shirt on court.", hue: 180 },
+      { id: 46, word: "Pullover", pron: "pul-oh-vur", def: "A warm sweater that you put on by pulling it over your head.", ex: "He wore a blue wool pullover over his office shirt.", hue: 198 },
+      { id: 47, word: "Flip-flops", pron: "flip-flops", def: "Simple plastic sandals with a strap that goes between your toes.", ex: "Don't forget your flip-flops for the beach shower.", hue: 190 },
+      { id: 48, word: "Kimono", pron: "ki-moh-noh", def: "A traditional loose Japanese robe with wide sleeves.", ex: "She wore an elegant floral kimono to the festival.", hue: 330 },
+      { id: 49, word: "Scarf-head", pron: "skahrf-hed", def: "A headscarf worn to cover the head for protective or fashion reasons.", ex: "She styled a beautiful yellow silk scarf-head.", hue: 60 },
+      { id: 50, word: "Windbreaker", pron: "wind-bray-kur", def: "A thin, light jacket that protects you from cold wind and light rain.", ex: "Wear your windbreaker if you are going sailing today.", hue: 140 }
+    ];
+
+    // ==============================================
+    // GENERATE UNIQUE COLORFUL SVG ILLUSTRATIONS
+    // ==============================================
+    function generateClothingSVG(word, hue) {
+      const mainColor = `hsl(${hue}, 85%, 70%)`;
+      const darkColor = `hsl(${hue}, 85%, 50%)`;
+      const lightColor = `hsl(${hue}, 90%, 90%)`;
+      const accentColor = `hsl(${(hue + 140) % 360}, 80%, 60%)`;
+
+      let content = "";
+
+      switch (word.toLowerCase()) {
+        case "shirt":
+          content = `
+            <path d="M 35 25 L 50 35 L 65 25 L 58 20 L 42 20 Z" fill="${darkColor}" />
+            <path d="M 30 25 L 50 38 L 70 25 L 60 55 L 40 55 Z" fill="${lightColor}" />
+            <path d="M 30 25 L 70 25 L 75 80 L 25 80 Z" fill="${mainColor}" />
+            <path d="M 30 25 L 15 45 L 22 48 L 30 35 Z" fill="${darkColor}" />
+            <path d="M 70 25 L 85 45 L 78 48 L 70 35 Z" fill="${darkColor}" />
+            <line x1="50" y1="35" x2="50" y2="80" stroke="${darkColor}" stroke-width="2" />
+            <circle cx="50" cy="45" r="2.5" fill="#FFF" />
+            <circle cx="50" cy="55" r="2.5" fill="#FFF" />
+            <circle cx="50" cy="65" r="2.5" fill="#FFF" />
+            <circle cx="50" cy="75" r="2.5" fill="#FFF" />
+            <rect x="56" y="40" width="10" height="12" rx="1" fill="${darkColor}" />
+          `;
+          break;
+        case "t-shirt":
+          content = `
+            <path d="M 40 20 Q 50 28 60 20 Z" fill="${darkColor}" />
+            <path d="M 30 20 L 70 20 L 72 75 Q 50 80 28 75 Z" fill="${mainColor}" />
+            <path d="M 30 20 L 12 35 L 20 45 L 28 35 Z" fill="${darkColor}" />
+            <path d="M 70 20 L 88 35 L 80 45 L 72 35 Z" fill="${darkColor}" />
+            <circle cx="50" cy="45" r="12" fill="#FFF" opacity="0.3" />
+            <polygon points="50,38 54,48 44,43 56,43 46,48" fill="${accentColor}" />
+          `;
+          break;
+        case "jeans":
+          content = `
+            <rect x="28" y="15" width="44" height="8" rx="2" fill="${darkColor}" />
+            <path d="M 28 23 L 72 23 L 74 40 L 26 40 Z" fill="${mainColor}" />
+            <path d="M 26 40 L 32 85 L 48 85 L 48 45 L 52 45 L 52 85 L 68 85 L 74 40 Z" fill="${mainColor}" />
+            <path d="M 32 23 C 34 30 40 30 42 23" fill="none" stroke="${accentColor}" stroke-width="1.5" />
+            <path d="M 68 23 C 66 30 60 30 58 23" fill="none" stroke="${accentColor}" stroke-width="1.5" />
+            <rect x="60" y="17" width="8" height="4" fill="#C2410C" />
+            <line x1="31" y1="60" x2="39" y2="60" stroke="${darkColor}" stroke-width="1.5" stroke-linecap="round" />
+            <line x1="61" y1="60" x2="69" y2="60" stroke="${darkColor}" stroke-width="1.5" stroke-linecap="round" />
+          `;
+          break;
+        case "trousers":
+          content = `
+            <rect x="30" y="15" width="40" height="7" rx="1.5" fill="${darkColor}" />
+            <path d="M 30 22 L 70 22 L 72 85 L 52 85 L 50 45 L 48 45 L 28 85 L 28 22" fill="${mainColor}" />
+            <line x1="38" y1="30" x2="38" y2="80" stroke="${darkColor}" stroke-width="1" />
+            <line x1="62" y1="30" x2="62" y2="80" stroke="${darkColor}" stroke-width="1" />
+            <rect x="35" y="15" width="3" height="7" fill="${accentColor}" />
+            <rect x="62" y="15" width="3" height="7" fill="${accentColor}" />
+          `;
+          break;
+        case "jacket":
+          content = `
+            <path d="M 28 20 L 72 20 L 75 75 L 25 75 Z" fill="${mainColor}" />
+            <path d="M 28 20 L 45 20 L 40 75 L 25 75 Z" fill="${darkColor}" />
+            <path d="M 72 20 L 55 20 L 62 75 L 75 75 Z" fill="${darkColor}" />
+            <path d="M 28 20 L 15 50 L 22 55 L 28 35 Z" fill="${mainColor}" />
+            <path d="M 72 20 L 85 50 L 78 55 L 72 35 Z" fill="${mainColor}" />
+            <polygon points="28,20 40,30 45,20" fill="${accentColor}" />
+            <polygon points="72,20 60,30 55,20" fill="${accentColor}" />
+            <line x1="50" y1="20" x2="50" y2="75" stroke="#94A3B8" stroke-width="2" stroke-dasharray="3,3" />
+            <rect x="48" y="45" width="4" height="8" rx="1" fill="#475569" />
+          `;
+          break;
+        case "coat":
+          content = `
+            <path d="M 28 15 L 72 15 L 78 90 L 22 90 Z" fill="${mainColor}" />
+            <path d="M 28 15 L 12 55 L 20 58 L 28 35 Z" fill="${darkColor}" />
+            <path d="M 72 15 L 88 55 L 80 58 L 72 35 Z" fill="${darkColor}" />
+            <path d="M 25 15 C 35 5 65 5 75 15 L 65 30 L 35 30 Z" fill="#F8FAFC" stroke="${accentColor}" stroke-width="2" />
+            <circle cx="40" cy="45" r="3.5" fill="#000" opacity="0.3" />
+            <circle cx="60" cy="45" r="3.5" fill="#000" opacity="0.3" />
+            <circle cx="40" cy="60" r="3.5" fill="#000" opacity="0.3" />
+            <circle cx="60" cy="60" r="3.5" fill="#000" opacity="0.3" />
+          `;
+          break;
+        case "dress":
+          content = `
+            <path d="M 36 12 Q 50 18 64 12 L 60 38 Q 50 42 40 38 Z" fill="${darkColor}" />
+            <path d="M 38 12 L 38 5 L 42 5 L 42 12 Z" fill="${accentColor}" />
+            <path d="M 58 12 L 58 5 L 62 5 L 62 12 Z" fill="${accentColor}" />
+            <path d="M 40 38 L 60 38 L 82 85 Q 50 95 18 85 Z" fill="${mainColor}" />
+            <circle cx="50" cy="38" r="4.5" fill="${accentColor}" />
+            <path d="M 46 38 Q 44 32 50 38 Z" fill="${accentColor}" />
+            <path d="M 54 38 Q 56 32 50 38 Z" fill="${accentColor}" />
+            <path d="M 35 60 Q 50 70 65 60" fill="none" stroke="${lightColor}" stroke-width="2" stroke-linecap="round" />
+            <path d="M 30 72 Q 50 82 70 72" fill="none" stroke="${lightColor}" stroke-width="2" stroke-linecap="round" />
+          `;
+          break;
+        case "skirt":
+          content = `
+            <rect x="32" y="25" width="36" height="8" rx="2" fill="${darkColor}" />
+            <path d="M 32 33 L 68 33 L 85 80 Q 50 85 15 80 Z" fill="${mainColor}" />
+            <line x1="41" y1="33" x2="30" y2="78" stroke="${darkColor}" stroke-width="1.5" />
+            <line x1="50" y1="33" x2="50" y2="80" stroke="${darkColor}" stroke-width="1.5" />
+            <line x1="59" y1="33" x2="70" y2="78" stroke="${darkColor}" stroke-width="1.5" />
+            <circle cx="30" cy="50" r="2.5" fill="#FFF" />
+            <circle cx="50" cy="50" r="2.5" fill="#FFF" />
+            <circle cx="70" cy="50" r="2.5" fill="#FFF" />
+            <circle cx="40" cy="65" r="2.5" fill="#FFF" />
+            <circle cx="60" cy="65" r="2.5" fill="#FFF" />
+          `;
+          break;
+        case "sweater":
+          content = `
+            <path d="M 35 15 Q 50 22 65 15 L 60 22 Q 50 28 40 22 Z" fill="${darkColor}" />
+            <path d="M 30 20 L 70 20 L 74 75 Q 50 80 26 75 Z" fill="${mainColor}" />
+            <path d="M 30 20 L 10 45 L 18 52 L 28 35 Z" fill="${mainColor}" />
+            <path d="M 70 20 L 90 45 L 82 52 L 72 35 Z" fill="${mainColor}" />
+            <path d="M 38 30 C 44 40 44 50 38 60" fill="none" stroke="${darkColor}" stroke-width="2" stroke-linecap="round" />
+            <path d="M 50 30 C 56 40 56 50 50 60" fill="none" stroke="${darkColor}" stroke-width="2" stroke-linecap="round" />
+            <path d="M 62 30 C 68 40 68 50 62 60" fill="none" stroke="${darkColor}" stroke-width="2" stroke-linecap="round" />
+            <rect x="26" y="73" width="48" height="4" rx="1" fill="${darkColor}" />
+          `;
+          break;
+        case "socks":
+          content = `
+            <g transform="translate(-10, 5)">
+              <rect x="30" y="20" width="16" height="6" rx="1" fill="${accentColor}" />
+              <path d="M 30 25 L 30 65 Q 30 75 40 75 L 55 75 C 60 75 60 63 50 63 L 46 63 L 46 25 Z" fill="${mainColor}" />
+              <circle cx="38" cy="40" r="3" fill="#FFF" opacity="0.6"/>
+              <circle cx="38" cy="50" r="3" fill="#FFF" opacity="0.6"/>
+              <path d="M 50 63 C 58 63 58 75 50 75 Z" fill="${darkColor}" />
+            </g>
+            <g transform="translate(15, 12) rotate(5)">
+              <rect x="30" y="20" width="16" height="6" rx="1" fill="${darkColor}" />
+              <path d="M 30 25 L 30 65 Q 30 75 40 75 L 55 75 C 60 75 60 63 50 63 L 46 63 L 46 25 Z" fill="${accentColor}" />
+              <rect x="30" y="35" width="16" height="4" fill="${mainColor}" />
+              <rect x="30" y="45" width="16" height="4" fill="${mainColor}" />
+              <path d="M 50 63 C 58 63 58 75 50 75 Z" fill="${darkColor}" />
+            </g>
+          `;
+          break;
+        case "shoes":
+          content = `
+            <g transform="translate(-5, -5)">
+              <path d="M 15 65 L 25 50 C 35 45 45 45 55 58 L 80 58 Q 85 58 85 70 L 15 70 Z" fill="${mainColor}" />
+              <rect x="15" y="70" width="12" height="6" fill="${darkColor}" />
+              <path d="M 28 70 Q 50 72 75 70" stroke="${darkColor}" stroke-width="2" />
+              <line x1="42" y1="52" x2="48" y2="48" stroke="#FFF" stroke-width="2" />
+              <line x1="45" y1="56" x2="51" y2="52" stroke="#FFF" stroke-width="2" />
+            </g>
+            <g transform="translate(10, 10)">
+              <path d="M 15 65 L 25 50 C 35 45 45 45 55 58 L 80 58 Q 85 58 85 70 L 15 70 Z" fill="${darkColor}" />
+              <rect x="15" y="70" width="12" height="6" fill="${mainColor}" />
+              <line x1="42" y1="52" x2="48" y2="48" stroke="#FFF" stroke-width="2" />
+            </g>
+          `;
+          break;
+        case "sneakers":
+          content = `
+            <path d="M 15 65 L 28 40 C 35 42 45 45 52 55 L 85 55 C 90 55 92 70 85 75 L 15 75 Z" fill="${mainColor}" />
+            <path d="M 15 72 L 86 72 C 90 72 90 77 84 77 L 15 77 Z" fill="#F8FAFC" stroke="${darkColor}" stroke-width="1" />
+            <path d="M 45 50 L 38 65" stroke="${accentColor}" stroke-width="4" stroke-linecap="round" />
+            <path d="M 52 52 L 45 67" stroke="${accentColor}" stroke-width="4" stroke-linecap="round" />
+            <path d="M 33 46 Q 40 48 45 42" stroke="#FFF" stroke-width="2.5" fill="none" />
+            <circle cx="80" cy="62" r="3.5" fill="#FFF" opacity="0.4" />
+          `;
+          break;
+        case "boots":
+          content = `
+            <path d="M 25 20 L 48 20 L 48 55 Q 55 55 65 65 L 75 68 C 82 70 80 80 70 80 L 25 80 Z" fill="${mainColor}" />
+            <rect x="25" y="20" width="23" height="6" rx="1" fill="${accentColor}" />
+            <path d="M 23 78 L 72 78 C 76 78 76 83 70 83 L 23 83 Z" fill="${darkColor}" />
+            <rect x="28" y="42" width="18" height="4" fill="${darkColor}" />
+            <rect x="34" y="40" width="6" height="8" fill="#FACC15" />
+          `;
+          break;
+        case "sandals":
+          content = `
+            <path d="M 15 70 L 85 70 C 90 70 90 75 85 75 L 15 75 Z" fill="#D97706" />
+            <path d="M 25 70 Q 40 45 50 70" fill="none" stroke="${mainColor}" stroke-width="6" stroke-linecap="round" />
+            <path d="M 55 70 Q 68 50 78 70" fill="none" stroke="${darkColor}" stroke-width="6" stroke-linecap="round" />
+            <circle cx="40" cy="57" r="3" fill="#FACC15" />
+          `;
+          break;
+        case "hat":
+          content = `
+            <path d="M 30 50 C 30 20 70 20 70 50 Z" fill="${mainColor}" />
+            <ellipse cx="50" cy="55" rx="42" ry="10" fill="${darkColor}" />
+            <path d="M 30 48 Q 50 52 70 48 L 70 51 Q 50 56 30 51 Z" fill="${accentColor}" />
+            <circle cx="60" cy="50" r="4.5" fill="${accentColor}" />
+          `;
+          break;
+        case "cap":
+          content = `
+            <path d="M 20 60 C 20 25 70 25 70 60 Z" fill="${mainColor}" />
+            <path d="M 64 54 Q 88 56 86 64 Q 68 64 60 56 Z" fill="${accentColor}" />
+            <circle cx="45" cy="27" r="3" fill="${darkColor}" />
+            <path d="M 20 54 Q 15 54 18 59" stroke="${darkColor}" stroke-width="2" />
+          `;
+          break;
+        case "scarf":
+          content = `
+            <path d="M 35 30 Q 50 20 65 30 L 55 45 Q 50 35 45 45 Z" fill="${darkColor}" />
+            <path d="M 38 42 L 34 85 L 46 85 L 48 42 Z" fill="${mainColor}" />
+            <path d="M 46 42 L 54 80 L 64 80 L 56 42 Z" fill="${accentColor}" />
+            <line x1="36" y1="55" x2="46" y2="55" stroke="#FFF" stroke-width="2" />
+            <line x1="35" y1="70" x2="45" y2="70" stroke="#FFF" stroke-width="2" />
+            <line x1="48" y1="60" x2="58" y2="60" stroke="#FFF" stroke-width="2" />
+            <line x1="35" y1="85" x2="35" y2="90" stroke="#64748B" stroke-width="1.5" />
+            <line x1="40" y1="85" x2="40" y2="90" stroke="#64748B" stroke-width="1.5" />
+            <line x1="45" y1="85" x2="45" y2="90" stroke="#64748B" stroke-width="1.5" />
+          `;
+          break;
+        case "gloves":
+          content = `
+            <g transform="translate(-10, 0)">
+              <rect x="25" y="55" width="20" height="15" rx="3" fill="${darkColor}" />
+              <path d="M 25 58 L 22 45 Q 24 40 28 45 L 30 30 Q 33 28 36 30 L 37 30 Q 40 28 42 32 L 44 33 Q 46 31 48 35 L 48 58 Z" fill="${mainColor}" />
+              <circle cx="35" cy="62" r="3.5" fill="#FFF" opacity="0.5" />
+            </g>
+            <g transform="translate(15, 10)">
+              <rect x="25" y="55" width="20" height="15" rx="3" fill="${mainColor}" />
+              <path d="M 25 58 L 22 45 Q 24 40 28 45 L 30 30 Q 33 28 36 30 L 37 30 Q 40 28 42 32 L 44 33 Q 46 31 48 35 L 48 58 Z" fill="${darkColor}" />
+            </g>
+          `;
+          break;
+        case "belt":
+          content = `
+            <path d="M 20 40 Q 50 30 80 40 L 80 50 Q 50 40 20 50 Z" fill="${mainColor}" />
+            <path d="M 25 46 Q 50 36 75 46" stroke="${darkColor}" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4,4" />
+            <rect x="42" y="36" width="16" height="18" rx="2" fill="#FACC15" stroke="#EAB308" stroke-width="1.5" />
+            <rect x="46" y="41" width="8" height="8" rx="1" fill="${darkColor}" />
+            <line x1="48" y1="45" x2="55" y2="45" stroke="#FACC15" stroke-width="2" />
+          `;
+          break;
+        case "pyjamas":
+          content = `
+            <g transform="translate(0, -8)">
+              <rect x="34" y="20" width="32" height="28" rx="3" fill="${mainColor}" />
+              <path d="M 34 20 L 22 32 L 28 36 L 34 28 Z" fill="${darkColor}" />
+              <path d="M 66 20 L 78 32 L 72 36 L 66 28 Z" fill="${darkColor}" />
+              <circle cx="50" cy="28" r="2" fill="#FFF" />
+              <circle cx="50" cy="36" r="2" fill="#FFF" />
+            </g>
+            <g transform="translate(0, 16)">
+              <path d="M 36 20 L 64 20 L 66 60 L 52 60 L 50 35 L 48 35 L 34 60 L 34 20" fill="${mainColor}" />
+              <rect x="34" y="52" width="10" height="4" fill="${accentColor}" />
+              <rect x="56" y="52" width="10" height="4" fill="${accentColor}" />
+            </g>
+          `;
+          break;
+        case "raincoat":
+          content = `
+            <path d="M 28 25 L 72 25 L 78 85 L 22 85 Z" fill="${mainColor}" />
+            <path d="M 38 25 C 38 12 62 12 62 25 Z" fill="${darkColor}" />
+            <path d="M 28 25 L 12 55 L 18 60 L 28 40 Z" fill="${darkColor}" />
+            <path d="M 72 25 L 88 55 L 82 60 L 72 40 Z" fill="${darkColor}" />
+            <line x1="50" y1="35" x2="50" y2="85" stroke="${darkColor}" stroke-width="2" />
+            <rect x="44" y="42" width="12" height="3" rx="1" fill="${accentColor}" />
+            <rect x="44" y="56" width="12" height="3" rx="1" fill="${accentColor}" />
+            <rect x="44" y="70" width="12" height="3" rx="1" fill="${accentColor}" />
+          `;
+          break;
+        case "swimsuit":
+          content = `
+            <path d="M 35 15 L 65 15 C 65 15 70 30 65 45 C 60 60 68 75 58 85 L 42 85 C 32 75 40 60 35 45 C 30 30 35 15 35 15 Z" fill="${mainColor}" />
+            <path d="M 38 15 Q 50 25 62 15" stroke="${accentColor}" stroke-width="3" fill="none" />
+            <circle cx="50" cy="42" r="8" fill="#FFF" opacity="0.3" />
+            <circle cx="50" cy="42" r="3" fill="${darkColor}" />
+          `;
+          break;
+        case "shorts":
+          content = `
+            <rect x="28" y="20" width="44" height="8" rx="2" fill="${darkColor}" />
+            <path d="M 28 28 L 72 28 L 76 65 L 52 65 L 50 40 L 48 40 L 24 65 L 28 28" fill="${mainColor}" />
+            <rect x="24" y="61" width="16" height="4" fill="${accentColor}" />
+            <rect x="60" y="61" width="16" height="4" fill="${accentColor}" />
+            <path d="M 50 24 Q 46 32 44 28" stroke="#FFF" stroke-width="2" fill="none" />
+            <path d="M 50 24 Q 54 32 56 28" stroke="#FFF" stroke-width="2" fill="none" />
+          `;
+          break;
+        case "tie":
+          content = `
+            <path d="M 35 15 L 65 15 L 55 25 L 45 25 Z" fill="${darkColor}" />
+            <polygon points="44,25 56,25 52,35 48,35" fill="${accentColor}" />
+            <polygon points="48,35 52,35 58,80 50,92 42,80" fill="${mainColor}" />
+            <line x1="46" y1="45" x2="54" y2="41" stroke="${accentColor}" stroke-width="3.5" />
+            <line x1="45" y1="58" x2="55" y2="54" stroke="${accentColor}" stroke-width="3.5" />
+            <line x1="44" y1="71" x2="56" y2="67" stroke="${accentColor}" stroke-width="3.5" />
+          `;
+          break;
+        case "slippers":
+          content = `
+            <g transform="translate(-10, 0)">
+              <ellipse cx="35" cy="65" rx="14" ry="25" fill="${mainColor}" />
+              <path d="M 21 60 Q 35 32 49 60 Z" fill="${darkColor}" />
+              <circle cx="35" cy="45" r="4" fill="${accentColor}" />
+            </g>
+            <g transform="translate(18, 10)">
+              <ellipse cx="35" cy="65" rx="14" ry="25" fill="${darkColor}" />
+              <path d="M 21 60 Q 35 32 49 60 Z" fill="${mainColor}" />
+              <circle cx="35" cy="45" r="4" fill="${accentColor}" />
+            </g>
+          `;
+          break;
+        case "blouse":
+          content = `
+            <path d="M 35 15 Q 50 22 65 15 L 60 22 Q 50 28 40 22 Z" fill="${darkColor}" />
+            <path d="M 30 20 L 70 20 L 73 70 Q 50 78 27 70 Z" fill="${mainColor}" />
+            <path d="M 30 20 C 15 25 15 45 28 42 Z" fill="${lightColor}" />
+            <path d="M 70 20 C 85 25 85 45 72 42 Z" fill="${lightColor}" />
+            <circle cx="50" cy="35" r="3" fill="#FFF" />
+            <circle cx="50" cy="48" r="3" fill="#FFF" />
+            <circle cx="50" cy="61" r="3" fill="#FFF" />
+          `;
+          break;
+        case "cardigan":
+          content = `
+            <path d="M 28 20 L 72 20 L 75 75 L 25 75 Z" fill="${mainColor}" />
+            <path d="M 28 20 L 45 20 L 38 75 L 25 75 Z" fill="${darkColor}" />
+            <path d="M 72 20 L 55 20 L 62 75 L 75 75 Z" fill="${darkColor}" />
+            <path d="M 28 20 L 15 50 L 22 55 L 28 35 Z" fill="${mainColor}" />
+            <path d="M 72 20 L 85 50 L 78 55 L 72 35 Z" fill="${mainColor}" />
+            <circle cx="41" cy="35" r="3" fill="#B45309" />
+            <circle cx="40" cy="50" r="3" fill="#B45309" />
+            <circle cx="39" cy="65" r="3" fill="#B45309" />
+          `;
+          break;
+        case "vest":
+          content = `
+            <path d="M 32 15 L 42 15 L 45 25 L 38 35 L 32 35 Z" fill="${darkColor}" />
+            <path d="M 68 15 L 58 15 L 55 25 L 62 35 L 68 35 Z" fill="${darkColor}" />
+            <path d="M 32 30 L 68 30 L 72 75 L 50 85 L 28 75 Z" fill="${mainColor}" />
+            <polygon points="32,30 68,30 50,55" fill="${lightColor}" />
+            <circle cx="50" cy="62" r="2.5" fill="#000" />
+            <circle cx="50" cy="72" r="2.5" fill="#000" />
+          `;
+          break;
+        case "suit":
+          content = `
+            <path d="M 35 50 L 65 50 L 68 92 L 52 92 L 50 68 L 48 68 L 32 92 L 35 50" fill="${darkColor}" />
+            <path d="M 28 20 L 72 20 L 75 65 L 25 65 Z" fill="${mainColor}" />
+            <polygon points="42,20 58,20 50,42" fill="#FFF" />
+            <polygon points="49,25 51,25 53,40 50,45 47,40" fill="${accentColor}" />
+            <circle cx="34" cy="32" r="2" fill="#FACC15" />
+          `;
+          break;
+        case "hoodie":
+          content = `
+            <path d="M 32 25 C 32 8 68 8 68 25 Z" fill="${darkColor}" />
+            <path d="M 28 25 L 72 25 L 75 80 L 25 80 Z" fill="${mainColor}" />
+            <path d="M 35 58 L 65 58 L 60 74 L 40 74 Z" fill="${darkColor}" />
+            <path d="M 28 25 L 12 52 L 18 58 L 28 40 Z" fill="${mainColor}" />
+            <path d="M 72 25 L 88 52 L 82 58 L 72 40 Z" fill="${mainColor}" />
+            <line x1="44" y1="25" x2="44" y2="42" stroke="#FFF" stroke-width="2.5" stroke-linecap="round" />
+            <line x1="56" y1="25" x2="56" y2="42" stroke="#FFF" stroke-width="2.5" stroke-linecap="round" />
+          `;
+          break;
+        case "beanie":
+          content = `
+            <path d="M 25 60 C 25 25 75 25 75 60 Z" fill="${mainColor}" />
+            <rect x="20" y="55" width="60" height="12" rx="4" fill="${darkColor}" stroke="${accentColor}" stroke-width="1.5" />
+            <circle cx="50" cy="22" r="8" fill="${accentColor}" />
+            <line x1="38" y1="35" x2="38" y2="55" stroke="${lightColor}" stroke-width="2" />
+            <line x1="50" y1="30" x2="50" y2="55" stroke="${lightColor}" stroke-width="2" />
+            <line x1="62" y1="35" x2="62" y2="55" stroke="${lightColor}" stroke-width="2" />
+          `;
+          break;
+        case "mittens":
+          content = `
+            <g transform="translate(-10, 5) rotate(-5)">
+              <rect x="25" y="55" width="22" height="12" rx="2" fill="${darkColor}" />
+              <path d="M 25 58 Q 20 50 25 28 C 30 20 45 20 47 38 L 47 58 Z" fill="${mainColor}" />
+              <path d="M 25 45 Q 12 40 22 52 Z" fill="${accentColor}" />
+              <line x1="32" y1="55" x2="32" y2="28" stroke="${darkColor}" stroke-width="1.5" stroke-dasharray="3,3" />
+            </g>
+            <g transform="translate(20, 15) rotate(15)">
+              <rect x="25" y="55" width="22" height="12" rx="2" fill="${mainColor}" />
+              <path d="M 25 58 Q 20 50 25 28 C 30 20 45 20 47 38 L 47 58 Z" fill="${darkColor}" />
+              <path d="M 25 45 Q 12 40 22 52 Z" fill="${accentColor}" />
+            </g>
+          `;
+          break;
+        case "bathrobe":
+          content = `
+            <path d="M 26 15 L 74 15 L 78 90 L 22 90 Z" fill="${mainColor}" />
+            <path d="M 26 15 L 50 45 L 60 45 L 74 15 L 64 15 L 50 35 L 36 15 Z" fill="${darkColor}" />
+            <rect x="20" y="52" width="60" height="6" rx="1.5" fill="${accentColor}" />
+            <path d="M 50 55 L 45 80 L 40 80" stroke="${accentColor}" stroke-width="3" stroke-linecap="round" fill="none" />
+            <path d="M 50 55 L 55 75 L 60 75" stroke="${accentColor}" stroke-width="3" stroke-linecap="round" fill="none" />
+          `;
+          break;
+        case "overalls":
+          content = `
+            <rect x="34" y="32" width="32" height="20" rx="1" fill="${darkColor}" />
+            <line x1="36" y1="15" x2="36" y2="35" stroke="${darkColor}" stroke-width="4" />
+            <line x1="64" y1="15" x2="64" y2="35" stroke="${darkColor}" stroke-width="4" />
+            <circle cx="36" cy="32" r="3.5" fill="#FACC15" />
+            <circle cx="64" cy="32" r="3.5" fill="#FACC15" />
+            <path d="M 26 50 L 74 50 L 76 90 L 54 90 L 50 68 L 46 68 L 24 90 Z" fill="${mainColor}" />
+            <rect x="42" y="38" width="16" height="10" rx="1" fill="${accentColor}" />
+          `;
+          break;
+        case "uniform":
+          content = `
+            <path d="M 28 20 L 72 20 L 75 62 L 25 62 Z" fill="${darkColor}" />
+            <polygon points="42,20 58,20 50,42" fill="#FFF" />
+            <circle cx="50" cy="38" r="4" fill="${accentColor}" />
+            <path d="M 32 62 L 68 62 L 76 90 Q 50 92 24 90 Z" fill="${mainColor}" />
+            <line x1="38" y1="62" x2="34" y2="90" stroke="${accentColor}" stroke-width="1.5" />
+            <line x1="50" y1="62" x2="50" y2="90" stroke="${accentColor}" stroke-width="1.5" />
+            <line x1="62" y1="62" x2="66" y2="90" stroke="${accentColor}" stroke-width="1.5" />
+          `;
+          break;
+        case "stockings":
+          content = `
+            <g transform="translate(-10, 5)">
+              <path d="M 30 15 C 33 25 35 55 31 85 L 43 85 C 47 70 45 25 42 15 Z" fill="${mainColor}" />
+              <rect x="30" y="15" width="12" height="4" fill="${accentColor}" />
+              <path d="M 31 85 C 31 88 43 88 43 85" stroke="${accentColor}" stroke-width="2" />
+            </g>
+            <g transform="translate(15, 10)">
+              <path d="M 30 15 C 33 25 35 55 31 85 L 43 85 C 47 70 45 25 42 15 Z" fill="${darkColor}" />
+              <rect x="30" y="15" width="12" height="4" fill="${mainColor}" />
+            </g>
+          `;
+          break;
+        case "apron":
+          content = `
+            <path d="M 38 25 C 38 10 62 10 62 25" fill="none" stroke="${darkColor}" stroke-width="3" />
+            <polygon points="36,25 64,25 58,45 42,45" fill="${mainColor}" />
+            <path d="M 24 45 L 76 45 L 70 88 L 30 88 Z" fill="${mainColor}" />
+            <rect x="38" y="55" width="24" height="18" rx="2" fill="${darkColor}" stroke="${accentColor}" stroke-width="1.5" />
+            <line x1="45" y1="60" x2="45" y2="68" stroke="#FFF" stroke-width="2" />
+            <line x1="55" y1="60" x2="55" y2="68" stroke="#FFF" stroke-width="2" />
+          `;
+          break;
+        case "bowtie":
+          content = `
+            <rect x="42" y="42" width="16" height="16" rx="4" fill="${darkColor}" z-index="10" />
+            <path d="M 42 50 L 15 30 L 15 70 Z" fill="${mainColor}" stroke="${darkColor}" stroke-width="2" />
+            <path d="M 58 50 L 85 30 L 85 70 Z" fill="${mainColor}" stroke="${darkColor}" stroke-width="2" />
+            <circle cx="28" cy="45" r="3" fill="#FFF" opacity="0.6" />
+            <circle cx="28" cy="55" r="3" fill="#FFF" opacity="0.6" />
+            <circle cx="72" cy="45" r="3" fill="#FFF" opacity="0.6" />
+            <circle cx="72" cy="55" r="3" fill="#FFF" opacity="0.6" />
+          `;
+          break;
+        case "tights":
+          content = `
+            <rect x="30" y="15" width="40" height="8" rx="1.5" fill="${darkColor}" />
+            <path d="M 30 23 L 70 23 L 72 82 Q 72 88 64 88 L 52 82 L 50 45 L 48 45 L 48 82 L 36 88 Q 28 88 28 82 Z" fill="${mainColor}" />
+            <circle cx="36" cy="52" r="3" fill="${accentColor}" />
+            <circle cx="64" cy="52" r="3" fill="${accentColor}" />
+          `;
+          break;
+        case "tracksuit":
+          content = `
+            <g transform="translate(0, -10)">
+              <path d="M 28 20 L 72 20 L 74 60 L 26 60 Z" fill="${mainColor}" />
+              <path d="M 28 20 L 14 48 L 22 52 L 28 35 Z" fill="${darkColor}" />
+              <path d="M 72 20 L 86 48 L 78 52 L 72 35 Z" fill="${darkColor}" />
+              <line x1="50" y1="20" x2="50" y2="60" stroke="#FFF" stroke-width="3" />
+            </g>
+            <g transform="translate(0, 22)">
+              <path d="M 30 20 L 70 20 L 72 68 L 55 68 L 50 35 L 45 68 L 28 68 Z" fill="${mainColor}" />
+              <line x1="33" y1="22" x2="33" y2="65" stroke="#FFF" stroke-width="2" />
+              <line x1="67" y1="22" x2="67" y2="65" stroke="#FFF" stroke-width="2" />
+            </g>
+          `;
+          break;
+        case "ear-muffs":
+          content = `
+            <path d="M 22 55 A 30 30 0 0 1 78 55" fill="none" stroke="${darkColor}" stroke-width="4" stroke-linecap="round" />
+            <circle cx="20" cy="58" r="14" fill="${mainColor}" stroke="${accentColor}" stroke-width="2" />
+            <circle cx="20" cy="58" r="8" fill="#FFF" opacity="0.4" />
+            <circle cx="80" cy="58" r="14" fill="${mainColor}" stroke="${accentColor}" stroke-width="2" />
+            <circle cx="80" cy="58" r="8" fill="#FFF" opacity="0.4" />
+          `;
+          break;
+        case "high-heels":
+          content = `
+            <path d="M 15 50 C 30 50 35 32 48 32 L 68 62 L 85 62 C 90 62 90 70 82 70 L 15 70 Z" fill="${mainColor}" />
+            <line x1="22" y1="70" x2="22" y2="92" stroke="${darkColor}" stroke-width="5" stroke-linecap="round" />
+            <path d="M 46 34 L 66 64 L 78 64" fill="none" stroke="${accentColor}" stroke-width="3" />
+            <circle cx="55" cy="42" r="3" fill="#FFF" />
+          `;
+          break;
+        case "wellington-boots":
+          content = `
+            <path d="M 22 18 L 48 18 L 48 55 Q 55 55 68 65 L 78 65 C 84 65 84 78 72 78 L 22 78 Z" fill="${mainColor}" />
+            <rect x="22" y="18" width="26" height="7" rx="1.5" fill="${accentColor}" />
+            <path d="M 20 76 L 76 76 C 80 76 80 81 74 81 L 20 81 Z" fill="${darkColor}" />
+            <circle cx="84" cy="40" r="3.5" fill="#38BDF8" />
+            <circle cx="12" cy="62" r="2.5" fill="#38BDF8" />
+          `;
+          break;
+        case "leggings":
+          content = `
+            <rect x="30" y="18" width="40" height="7" rx="1" fill="${darkColor}" />
+            <path d="M 30 25 L 70 25 L 72 88 L 55 88 L 50 42 L 45 88 L 28 88 Z" fill="${mainColor}" />
+            <path d="M 34 30 Q 38 55 32 80" fill="none" stroke="#FFF" stroke-width="2" opacity="0.4" />
+          `;
+          break;
+        case "polo-shirt":
+          content = `
+            <path d="M 35 22 L 50 32 L 65 22 L 58 16 L 42 16 Z" fill="${darkColor}" />
+            <path d="M 30 22 L 70 22 L 72 75 L 28 75 Z" fill="${mainColor}" />
+            <path d="M 30 22 L 14 36 L 20 44 L 28 34 Z" fill="${darkColor}" />
+            <path d="M 70 22 L 86 36 L 80 44 L 72 34 Z" fill="${darkColor}" />
+            <circle cx="50" cy="40" r="2" fill="#000" />
+            <circle cx="50" cy="48" r="2" fill="#000" />
+          `;
+          break;
+        case "pullover":
+          content = `
+            <path d="M 30 20 L 70 20 L 73 78 L 27 78 Z" fill="${mainColor}" />
+            <path d="M 30 20 L 12 48 L 18 54 L 28 35 Z" fill="${darkColor}" />
+            <path d="M 70 20 L 88 48 L 82 54 L 72 35 Z" fill="${darkColor}" />
+            <polygon points="38,20 62,20 50,38" fill="${lightColor}" />
+            <line x1="50" y1="20" x2="50" y2="35" stroke="${accentColor}" stroke-width="2" />
+          `;
+          break;
+        case "flip-flops":
+          content = `
+            <g transform="translate(-12, 0)">
+              <ellipse cx="35" cy="65" rx="13" ry="24" fill="${mainColor}" />
+              <path d="M 35 50 L 25 65 M 35 50 L 45 65" stroke="${darkColor}" stroke-width="3" stroke-linecap="round" />
+            </g>
+            <g transform="translate(16, 10)">
+              <ellipse cx="35" cy="65" rx="13" ry="24" fill="${darkColor}" />
+              <path d="M 35 50 L 25 65 M 35 50 L 45 65" stroke="${mainColor}" stroke-width="3" stroke-linecap="round" />
+            </g>
+          `;
+          break;
+        case "kimono":
+          content = `
+            <path d="M 30 18 L 70 18 L 74 88 L 26 88 Z" fill="${mainColor}" />
+            <rect x="10" y="22" width="20" height="45" rx="2" fill="${darkColor}" />
+            <rect x="70" y="22" width="20" height="45" rx="2" fill="${darkColor}" />
+            <rect x="27" y="45" width="46" height="15" fill="${accentColor}" />
+            <circle cx="50" cy="35" r="3" fill="#FFF" />
+            <circle cx="42" cy="75" r="3.5" fill="#FFF" opacity="0.5" />
+            <circle cx="58" cy="75" r="3.5" fill="#FFF" opacity="0.5" />
+          `;
+          break;
+        case "scarf-head":
+          content = `
+            <circle cx="50" cy="50" r="22" fill="#FDBA74" />
+            <path d="M 28 50 C 28 22 72 22 72 50 L 68 62 L 32 62 Z" fill="${mainColor}" stroke="${darkColor}" stroke-width="1" />
+            <circle cx="50" cy="64" r="5" fill="${accentColor}" />
+            <path d="M 46 64 L 38 78 L 44 78 Z" fill="${accentColor}" />
+            <path d="M 54 64 L 62 78 L 56 78 Z" fill="${accentColor}" />
+          `;
+          break;
+        case "windbreaker":
+          content = `
+            <path d="M 28 22 L 72 22 L 75 78 L 25 78 Z" fill="${mainColor}" />
+            <path d="M 28 22 L 72 22 L 68 45 L 32 45 Z" fill="${accentColor}" />
+            <path d="M 28 22 L 14 50 L 22 54 L 28 35 Z" fill="${darkColor}" />
+            <path d="M 72 22 L 86 50 L 78 54 L 72 35 Z" fill="${darkColor}" />
+            <line x1="50" y1="22" x2="50" y2="78" stroke="#475569" stroke-width="2" />
+          `;
+          break;
+        default:
+          content = `
+            <circle cx="50" cy="50" r="30" fill="${mainColor}" />
+            <rect x="40" y="40" width="20" height="20" rx="3" fill="#FFF" />
+          `;
+      }
+
+      return `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="w-full h-full drop-shadow-sm select-none">
+          <defs>
+            <radialGradient id="grad-${word}" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.8"/>
+              <stop offset="100%" stop-color="#FFF0F2" stop-opacity="0.3"/>
+            </radialGradient>
+          </defs>
+          <circle cx="50" cy="50" r="46" fill="url(#grad-${word})" stroke="#FFE1E6" stroke-width="1.5" />
+          ${content}
+        </svg>
+      `;
+    }
+
+    // ==============================================
+    // SPEECH SYNTHESIS NATIVE FEMALE VOICE CONTROLLER
+    // ==============================================
+    let femaleVoice = null;
+
+    function initSpeechVoice() {
+      if (!('speechSynthesis' in window)) return;
+      
+      const findVoice = () => {
+        const voices = window.speechSynthesis.getVoices();
+        femaleVoice = voices.find(v => 
+          (v.lang.startsWith('en-') && (
+            v.name.toLowerCase().includes('google us english') ||
+            v.name.toLowerCase().includes('samantha') ||
+            v.name.toLowerCase().includes('zira') ||
+            v.name.toLowerCase().includes('hazel') ||
+            v.name.toLowerCase().includes('susan') ||
+            v.name.toLowerCase().includes('female') ||
+            v.name.toLowerCase().includes('natural')
+          ))
+        ) || voices.find(v => v.lang.startsWith('en-')) || voices[0];
+
+        if (femaleVoice) {
+          const pill = document.getElementById('voice-info-pill');
+          pill.innerText = `Voice initialized: ${femaleVoice.name}`;
+          pill.classList.remove('hidden');
+          setTimeout(() => pill.classList.add('hidden'), 3000);
+        }
+      };
+
+      findVoice();
+      if (window.speechSynthesis.onvoiceschanged !== undefined) {
+        window.speechSynthesis.onvoiceschanged = findVoice;
+      }
+    }
+
+    function speakWord(text) {
+      if (!('speechSynthesis' in window)) {
+        console.warn("Speech synthesis not supported.");
+        return;
+      }
+      window.speechSynthesis.cancel();
+
+      const utterance = new SpeechSynthesisUtterance(text);
+      if (femaleVoice) {
+        utterance.voice = femaleVoice;
+      }
+      utterance.rate = 0.85;
+      utterance.pitch = 1.05;
+      window.speechSynthesis.speak(utterance);
+    }
+
+    // ==============================================
+    // MAIN STATE INITIALIZATION & LOCAL STORAGE
+    // ==============================================
+    function loadSavedState() {
+      const saved = localStorage.getItem('the_wardrobe_progress');
+      if (saved) {
+        try {
+          const parsed = JSON.parse(saved);
+          if (parsed.learnedWords) {
+            state.learnedWords = new Set(parsed.learnedWords);
+          }
+          if (parsed.unlockedQuizzes) {
+            state.unlockedQuizzes = parsed.unlockedQuizzes;
+          }
+        } catch (e) {
+          console.error("Error loading progress state", e);
+        }
+      }
+    }
+
+    function saveState() {
+      const dataToSave = {
+        learnedWords: Array.from(state.learnedWords),
+        unlockedQuizzes: state.unlockedQuizzes
+      };
+      localStorage.setItem('the_wardrobe_progress', JSON.stringify(dataToSave));
+    }
+
+    // Navigation Switcher
+    function navigateTo(pageId) {
+      state.currentPage = pageId;
+      playClick();
+      
+      // Update UI panels
+      document.querySelectorAll('.page-section').forEach(el => el.classList.add('hidden'));
+      const activeEl = document.getElementById(`page-${pageId}`);
+      if (activeEl) {
+        activeEl.classList.remove('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Update Navigation Buttons active style
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        if (btn.getAttribute('data-page') === pageId) {
+          btn.className = "nav-btn px-4 py-2.5 rounded-2xl text-sm font-bold transition flex items-center gap-2 bg-pink-400 text-white shadow-md shadow-pink-100";
+        } else {
+          btn.className = "nav-btn px-4 py-2.5 rounded-2xl text-sm font-bold transition flex items-center gap-2 text-slate-600 hover:bg-pink-50/50 hover:text-pink-600";
+        }
+      });
+
+      // Page-specific initialization triggers
+      if (pageId === 'home') {
+        renderDashboardStats();
+      } else if (pageId === 'learn') {
+        renderLearnCard();
+      } else if (pageId === 'learned') {
+        renderLearnedWordsPage();
+        handleSearch();
+      } else if (pageId === 'quiz') {
+        renderQuizLevelSelector();
+      } else if (pageId === 'games') {
+        exitGame(); 
+      } else if (pageId === 'progress') {
+        renderProgressPage();
+      }
+
+      lucide.createIcons();
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const icon = document.getElementById('mobile-menu-icon');
+      if (menu.classList.contains('hidden')) {
+        menu.classList.remove('hidden');
+        icon.setAttribute('data-lucide', 'x');
+      } else {
+        menu.classList.add('hidden');
+        icon.setAttribute('data-lucide', 'menu');
+      }
+      lucide.createIcons();
+    }
+
+    // ==============================================
+    // HOME & DASHBOARD RENDER LOGIC
+    // ==============================================
+    function renderDashboardStats() {
+      const learnedCount = state.learnedWords.size;
+      const learnedPercent = Math.round((learnedCount / 50) * 100);
+      
+      const quizzesCount = state.unlockedQuizzes.length;
+      const quizzesPercent = Math.round((quizzesCount / 5) * 100);
+      const masterPercent = Math.round((learnedPercent * 0.6) + (quizzesPercent * 0.4));
+      
+      const learnedCounter = document.getElementById('dash-learned-count');
+      if (learnedCounter) {
+        learnedCounter.innerText = `${learnedCount} / 50`;
+        document.getElementById('dash-learned-bar').style.width = `${learnedPercent}%`;
+        document.getElementById('dash-learned-text').innerText = `${learnedPercent}% Completed`;
+        document.getElementById('dash-quizzes-count').innerText = `${quizzesCount} / 5`;
+        document.getElementById('dash-quizzes-bar').style.width = `${quizzesPercent}%`;
+        document.getElementById('dash-quizzes-text').innerText = `Level ${quizzesCount} is Unlocked!`;
+        document.getElementById('dash-overall-percent').innerText = `${masterPercent}%`;
+        document.getElementById('dash-overall-bar').style.width = `${masterPercent}%`;
+        document.getElementById('dash-overall-text').innerText = masterPercent > 80 ? "Excellent English Skills!" : "Keep practicing!";
+      }
+    }
+
+    // ==============================================
+    // LEARNING SECTION LOGIC
+    // ==============================================
+    function renderLearnCard() {
+      const wordObj = clothesDatabase[state.currentLearnIndex];
+      if (!wordObj) return;
+
+      document.getElementById('learn-word').innerText = wordObj.word;
+      document.getElementById('learn-pron').innerText = wordObj.pron;
+      document.getElementById('learn-def').innerText = wordObj.def;
+      document.getElementById('learn-ex').innerText = `"${wordObj.ex}"`;
+      document.getElementById('learn-progress-indicator').innerText = `${state.currentLearnIndex + 1} / 50`;
+
+      const container = document.getElementById('learn-img-container');
+      container.innerHTML = generateClothingSVG(wordObj.word, wordObj.hue);
+
+      const learnBtn = document.getElementById('learn-status-btn');
+      if (state.learnedWords.has(wordObj.id)) {
+        learnBtn.className = "w-full sm:w-auto px-6 py-3 border-2 border-emerald-500 bg-emerald-50 text-emerald-700 font-bold rounded-2xl flex items-center justify-center gap-2 transition duration-200";
+        learnBtn.innerHTML = `<i data-lucide="check-circle" class="w-5 h-5"></i> <span>Learned!</span>`;
+      } else {
+        learnBtn.className = "w-full sm:w-auto px-6 py-3 border-2 border-pink-200 bg-white hover:bg-pink-50/50 text-pink-500 font-bold rounded-2xl flex items-center justify-center gap-2 transition duration-200";
+        learnBtn.innerHTML = `<i data-lucide="circle" class="w-5 h-5"></i> <span>Mark as Learned</span>`;
+      }
+
+      lucide.createIcons();
+
+      if (state.autoplayAudio) {
+        setTimeout(() => {
+          speakWord(wordObj.word);
+        }, 150);
+      }
+    }
+
+    function speakCurrentWord() {
+      const wordObj = clothesDatabase[state.currentLearnIndex];
+      if (wordObj) {
+        speakWord(wordObj.word);
+        playBeep(650, 0.05);
+      }
+    }
+
+    function toggleAutoplay() {
+      state.autoplayAudio = !state.autoplayAudio;
+      const sw = document.getElementById('autoplay-switch');
+      const knob = document.getElementById('autoplay-knob');
+      if (state.autoplayAudio) {
+        sw.classList.remove('bg-slate-200');
+        sw.classList.add('bg-pink-400');
+        knob.classList.add('translate-x-6');
+        playBeep(550, 0.05);
+      } else {
+        sw.classList.add('bg-slate-200');
+        sw.classList.remove('bg-pink-400');
+        knob.classList.remove('translate-x-6');
+      }
+    }
+
+    function toggleWordLearnedCurrent() {
+      const wordObj = clothesDatabase[state.currentLearnIndex];
+      if (!wordObj) return;
+
+      if (state.learnedWords.has(wordObj.id)) {
+        state.learnedWords.delete(wordObj.id);
+        playBeep(350, 0.08);
+      } else {
+        state.learnedWords.add(wordObj.id);
+        playSoundCorrect();
+      }
+      saveState();
+      renderLearnCard();
+    }
+
+    // ==============================================
+    // LEARNED WORDS LIST SCREEN
+    // ==============================================
+    function renderLearnedWordsPage() {
+      const totalLearned = state.learnedWords.size;
+      const totalRemaining = 50 - totalLearned;
+      const completionPercent = Math.round((totalLearned / 50) * 100);
+
+      document.getElementById('learned-stat-count').innerText = `${totalLearned} / 50`;
+      document.getElementById('learned-stat-bar').style.width = `${completionPercent}%`;
+      document.getElementById('learned-stat-yes').innerText = totalLearned;
+      document.getElementById('learned-stat-no').innerText = totalRemaining;
+      document.getElementById('learned-list-count').innerText = totalLearned;
+
+      const emptyState = document.getElementById('learned-empty');
+      const populatedGrid = document.getElementById('learned-grid');
+
+      if (totalLearned === 0) {
+        emptyState.classList.remove('hidden');
+        populatedGrid.classList.add('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+        populatedGrid.classList.remove('hidden');
+        
+        populatedGrid.innerHTML = "";
+        clothesDatabase.forEach(item => {
+          if (state.learnedWords.has(item.id)) {
+            const card = document.createElement('div');
+            card.className = "flex items-center justify-between p-4 border border-pink-100 rounded-2xl bg-white shadow-sm hover:border-pink-300 transition";
+            card.innerHTML = `
+              <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center p-1">
+                  ${generateClothingSVG(item.word, item.hue)}
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-800 text-base flex items-center gap-2">
+                    ${item.word}
+                    <span class="text-xs font-semibold px-2 py-0.5 bg-pink-50 rounded-lg text-pink-500 font-sans">${item.pron}</span>
+                  </h4>
+                  <p class="text-xs text-slate-400 mt-0.5 line-clamp-1">${item.def}</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-1">
+                <button onclick="speakWord('${item.word}')" class="p-2 text-pink-500 hover:bg-pink-50 rounded-xl transition" title="Speak word">
+                  <i data-lucide="volume-2" class="w-4 h-4"></i>
+                </button>
+                <button onclick="removeWordFromLearned(${item.id})" class="p-2 text-slate-400 hover:text-red-400 hover:bg-pink-50/20 rounded-xl transition" title="Mark as unlearned">
+                  <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+              </div>
+            `;
+            populatedGrid.appendChild(card);
+          }
+        });
+        lucide.createIcons();
+      }
+    }
+
+    function removeWordFromLearned(id) {
+      state.learnedWords.delete(id);
+      playBeep(350, 0.08);
+      saveState();
+      renderLearnedWordsPage();
+    }
+
+    function clearAllLearnedWords() {
+      if (confirm("Are you sure you want to reset all your study progress? This will lock all level quizzes again.")) {
+        state.learnedWords.clear();
+        state.unlockedQuizzes = [1];
+        saveState();
+        renderLearnedWordsPage();
+        playSoundWrong();
+      }
+    }
+
+    // ==============================================
+    // SEARCH & INSTANT LOOKUP ENGINE
+    // ==============================================
+    function handleSearch() {
+      const input = document.getElementById('search-input').value.toLowerCase().trim();
+      const filter = document.getElementById('search-filter').value;
+      const grid = document.getElementById('search-results-grid');
+      const noResults = document.getElementById('search-no-results');
+
+      grid.innerHTML = "";
+      let matchedCount = 0;
+
+      clothesDatabase.forEach(item => {
+        const matchesQuery = item.word.toLowerCase().includes(input);
+        const matchesFilter = filter === 'all' || 
+          (filter === 'learned' && state.learnedWords.has(item.id)) || 
+          (filter === 'remaining' && !state.learnedWords.has(item.id));
+
+        if (matchesQuery && matchesFilter) {
+          matchedCount++;
+          const card = document.createElement('div');
+          card.className = "bg-white border border-pink-100 hover:border-pink-300 rounded-3xl p-4 text-center shadow-sm relative hover:shadow-md transition flex flex-col justify-between group";
+          
+          const isLearned = state.learnedWords.has(item.id);
+
+          card.innerHTML = `
+            <div class="absolute top-3 left-3">
+              ${isLearned ? 
+                `<span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center" title="Learned"><i data-lucide="check" class="w-3 h-3 stroke-[3]"></i></span>` : 
+                `<span class="w-5 h-5 rounded-full bg-pink-50 text-pink-400 flex items-center justify-center" title="Studying"><i data-lucide="clock" class="w-3 h-3"></i></span>`
+              }
+            </div>
+
+            <div class="w-24 h-24 mx-auto p-2 flex items-center justify-center transition group-hover:scale-105 duration-200">
+              ${generateClothingSVG(item.word, item.hue)}
+            </div>
+
+            <div class="mt-2 space-y-1">
+              <h4 class="font-extrabold text-slate-800 text-lg group-hover:text-pink-500 transition">${item.word}</h4>
+              <p class="text-xs text-pink-500 font-semibold bg-pink-50 inline-block px-2 py-0.5 rounded-lg">${item.pron}</p>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-pink-100/50 flex items-center justify-center gap-2">
+              <button onclick="speakWord('${item.word}')" class="p-2 hover:bg-pink-50 text-pink-500 rounded-xl transition" title="Speak pronunciation">
+                <i data-lucide="volume-2" class="w-4 h-4"></i>
+              </button>
+              <button onclick="studyWordFromSearch(${clothesDatabase.indexOf(item)})" class="p-2 hover:bg-slate-50 text-slate-500 rounded-xl transition" title="Go to Study Card">
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+            </div>
+          `;
+          grid.appendChild(card);
+        }
+      });
+
+      lucide.createIcons();
+
+      if (matchedCount === 0) {
+        noResults.classList.remove('hidden');
+        grid.classList.add('hidden');
+      } else {
+        noResults.classList.add('hidden');
+        grid.classList.remove('hidden');
+      }
+    }
+
+    function studyWordFromSearch(index) {
+      state.currentLearnIndex = index;
+      navigateTo('learn');
+    }
+
+    // ==============================================
+    // PROGRESSIVE QUIZZES LEVEL MECHANICS
+    // ==============================================
+    const quizLevelsConfig = [
+      { level: 1, title: "Easy", desc: "Identify Image to Word", unlockReq: 0 },
+      { level: 2, title: "Medium", desc: "Identify Word to Definition", unlockReq: 1 },
+      { level: 3, title: "Medium+", desc: "Identify Definition to Word", unlockReq: 2 },
+      { level: 4, title: "Hard", desc: "Complete the Sentence", unlockReq: 3 },
+      { level: 5, title: "Challenge", desc: "Mixed Mode Assessment", unlockReq: 4 }
+    ];
+
+    function renderQuizLevelSelector() {
+      const parent = document.getElementById('quiz-level-selector');
+      parent.innerHTML = "";
+
+      document.getElementById('quiz-active-panel').classList.add('hidden');
+      document.getElementById('quiz-score-panel').classList.add('hidden');
+
+      quizLevelsConfig.forEach(cfg => {
+        const isUnlocked = state.unlockedQuizzes.includes(cfg.level);
+        const card = document.createElement('div');
+        card.className = `p-6 rounded-[2rem] border-2 flex flex-col justify-between transition h-64 ${
+          isUnlocked 
+            ? 'bg-white border-pink-100 hover:border-pink-300 hover:shadow-md cursor-pointer' 
+            : 'bg-slate-50 border-slate-100 opacity-70 cursor-not-allowed'
+        }`;
+
+        card.innerHTML = `
+          <div class="space-y-2">
+            <div class="flex justify-between items-center">
+              <span class="text-xs font-extrabold uppercase tracking-widest text-slate-400">Level ${cfg.level}</span>
+              ${isUnlocked ? 
+                `<span class="text-xs px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-600 font-bold flex items-center gap-1"><i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Playable</span>` : 
+                `<span class="text-xs px-2.5 py-1 rounded-full bg-slate-200 text-slate-500 font-bold flex items-center gap-1"><i data-lucide="lock" class="w-3.5 h-3.5"></i> Locked</span>`
+              }
+            </div>
+            <h3 class="text-2xl font-bold text-slate-800 mt-2">${cfg.title}</h3>
+            <p class="text-sm text-slate-500">${cfg.desc}</p>
+          </div>
+
+          <div class="pt-4 border-t border-slate-50">
+            ${isUnlocked ? 
+              `<button onclick="startQuiz(${cfg.level})" class="w-full py-3 bg-pink-400 hover:bg-pink-500 text-white font-bold rounded-xl transition flex items-center justify-center gap-2">Start Quiz <i data-lucide="play" class="w-4 h-4 fill-white"></i></button>` : 
+              `<button disabled class="w-full py-3 bg-slate-200 text-slate-400 font-bold rounded-xl cursor-not-allowed">Locked</button>`
+            }
+          </div>
+        `;
+
+        parent.appendChild(card);
+      });
+      lucide.createIcons();
+    }
+
+    function startQuiz(level) {
+      state.currentQuizLevel = level;
+      state.activeQuizIndex = 0;
+      state.quizScore = 0;
+      state.isQuizAnswered = false;
+
+      state.activeQuizQuestions = generateQuizQuestionsForLevel(level);
+
+      document.getElementById('quiz-level-selector').classList.add('hidden');
+      document.getElementById('quiz-active-panel').classList.remove('hidden');
+      document.getElementById('quiz-score-panel').classList.add('hidden');
+
+      document.getElementById('quiz-level-tag').innerText = `Quiz Level ${level}`;
+      document.getElementById('quiz-title-tag').innerText = quizLevelsConfig[level - 1].desc;
+
+      renderQuizQuestion();
+      playBeep(580, 0.08);
+    }
+
+    function generateQuizQuestionsForLevel(level) {
+      const shuffled = [...clothesDatabase].sort(() => Math.random() - 0.5);
+      const chosen = shuffled.slice(0, 10); 
+
+      return chosen.map((item, index) => {
+        const choices = [item.word];
+        const remainingPool = clothesDatabase.filter(d => d.word !== item.word);
+        
+        const distractors = [];
+        while (distractors.length < 3) {
+          const randIdx = Math.floor(Math.random() * remainingPool.length);
+          const candidate = remainingPool[randIdx].word;
+          if (!distractors.includes(candidate)) {
+            distractors.push(candidate);
+          }
+        }
+        
+        const finalOptions = [...choices, ...distractors].sort(() => Math.random() - 0.5);
+
+        return {
+          id: index,
+          correctWord: item.word,
+          correctObject: item,
+          options: finalOptions,
+          levelSpecificPrompt: getPromptForQuizLevel(level, item)
+        };
+      });
+    }
+
+    function getPromptForQuizLevel(level, item) {
+      switch (level) {
+        case 1: return "Which clothing item is shown in the image?";
+        case 2: return `What is the correct English definition of the word "${item.word}"?`;
+        case 3: return "Which clothing word matches this definition?";
+        case 4: return "Complete the sentence with the correct clothing item:";
+        case 5: return "Assessment Challenge: Identify correct vocabulary item:";
+        default: return "Select the correct answer:";
+      }
+    }
+
+    function renderQuizQuestion() {
+      const q = state.activeQuizQuestions[state.activeQuizIndex];
+      if (!q) return;
+
+      const fdb = document.getElementById('quiz-feedback-banner');
+      fdb.classList.add('hidden');
+
+      const nextBtn = document.getElementById('quiz-next-btn');
+      nextBtn.disabled = true;
+      nextBtn.className = "px-6 py-3 bg-slate-100 text-slate-400 disabled:opacity-50 disabled:cursor-not-allowed font-bold rounded-xl flex items-center gap-2 transition";
+
+      document.getElementById('quiz-progress-text').innerText = `Question ${state.activeQuizIndex + 1} of 10`;
+      const percentage = ((state.activeQuizIndex + 1) / 10) * 100;
+      document.getElementById('quiz-progress-bar').style.width = `${percentage}%`;
+
+      const promptEl = document.getElementById('quiz-prompt');
+      const imgWrapper = document.getElementById('quiz-img-wrapper');
+      
+      const lvl = state.currentQuizLevel;
+      
+      if (lvl === 1) { // Image -> Word
+        imgWrapper.classList.remove('hidden');
+        imgWrapper.innerHTML = generateClothingSVG(q.correctWord, q.correctObject.hue);
+        promptEl.innerText = q.levelSpecificPrompt;
+      } else if (lvl === 2) { // Word -> Definition
+        imgWrapper.classList.add('hidden');
+        promptEl.innerHTML = `<span class="text-pink-500">"${q.correctWord}"</span>`;
+      } else if (lvl === 3) { // Definition -> Word
+        imgWrapper.classList.add('hidden');
+        promptEl.innerHTML = `<span class="text-slate-600 block text-lg font-medium italic mt-2">"${q.correctObject.def}"</span>`;
+      } else if (lvl === 4) { // Complete sentence
+        imgWrapper.classList.add('hidden');
+        const blankedSentence = q.correctObject.ex.replace(new RegExp(q.correctWord, 'gi'), "_______");
+        promptEl.innerHTML = `<span class="text-slate-600 block text-lg font-medium italic mt-2">"${blankedSentence}"</span>`;
+      } else { // Mixed mode assessment (Challenge)
+        if (q.id % 2 === 0) {
+          imgWrapper.classList.remove('hidden');
+          imgWrapper.innerHTML = generateClothingSVG(q.correctWord, q.correctObject.hue);
+          promptEl.innerText = "Challenge: Match the image to the word:";
+        } else {
+          imgWrapper.classList.add('hidden');
+          promptEl.innerHTML = `Challenge: Match definition to word: <span class="text-slate-600 block text-lg font-medium italic mt-2">"${q.correctObject.def}"</span>`;
+        }
+      }
+
+      // Generate Answer grid
+      const grid = document.getElementById('quiz-options-container');
+      grid.innerHTML = "";
+
+      let currentChoices = q.options;
+      if (lvl === 2) {
+        currentChoices = q.options.map(optWord => {
+          const matchItem = clothesDatabase.find(d => d.word === optWord);
+          return matchItem ? matchItem.def : "";
+        });
+      }
+
+      currentChoices.forEach((choiceText, index) => {
+        const optionBtn = document.createElement('button');
+        optionBtn.className = "p-4 border-2 border-pink-100 hover:border-pink-300 bg-white rounded-2xl font-bold text-left text-slate-700 transition transform duration-200 active:scale-98 flex items-center justify-between";
+        optionBtn.innerHTML = `
+          <span>${choiceText}</span>
+          <span class="indicator-icon w-6 h-6 rounded-full bg-pink-50/50 border border-pink-100 flex items-center justify-center text-xs text-pink-400 font-bold">${index + 1}</span>
+        `;
+        optionBtn.onclick = () => submitQuizAnswer(index, optionBtn, choiceText);
+        grid.appendChild(optionBtn);
+      });
+
+      state.isQuizAnswered = false;
+    }
+
+    function submitQuizAnswer(selectedIndex, buttonEl, selectedText) {
+      if (state.isQuizAnswered) return;
+      state.isQuizAnswered = true;
+
+      const q = state.activeQuizQuestions[state.activeQuizIndex];
+      const lvl = state.currentQuizLevel;
+
+      let isCorrect = false;
+      let correctAnswerString = q.correctWord;
+      
+      if (lvl === 2) {
+        isCorrect = selectedText === q.correctObject.def;
+        correctAnswerString = q.correctObject.def;
+      } else {
+        isCorrect = selectedText === q.correctWord;
+      }
+
+      speakWord(q.correctWord);
+
+      if (isCorrect) {
+        playSoundCorrect();
+        state.quizScore++;
+        buttonEl.className = "p-4 border-2 border-emerald-500 bg-emerald-50 text-emerald-800 font-bold text-left rounded-2xl flex items-center justify-between";
+        const indicator = buttonEl.querySelector('.indicator-icon');
+        if (indicator) {
+          indicator.className = "w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs";
+          indicator.innerHTML = "<i data-lucide='check' class='w-4 h-4'></i>";
+        }
+        
+        showQuizFeedback(true, "Correct! Great vocabulary skills!");
+      } else {
+        playSoundWrong();
+        buttonEl.className = "p-4 border-2 border-red-500 bg-red-50 text-red-800 font-bold text-left rounded-2xl flex items-center justify-between";
+        const indicator = buttonEl.querySelector('.indicator-icon');
+        if (indicator) {
+          indicator.className = "w-6 h-6 rounded-full bg-red-500 text-white flex items-center justify-center text-xs";
+          indicator.innerHTML = "<i data-lucide='x' class='w-4 h-4'></i>";
+        }
+
+        const buttons = document.getElementById('quiz-options-container').children;
+        for (let btn of buttons) {
+          const firstSpan = btn.querySelector('span');
+          if (!firstSpan) continue;
+          const spanText = firstSpan.innerText;
+          
+          let matchesCorrect = false;
+          if (lvl === 2) {
+            matchesCorrect = (spanText === q.correctObject.def);
+          } else {
+            matchesCorrect = (spanText === q.correctWord);
+          }
+
+          if (matchesCorrect) {
+            btn.className = "p-4 border-2 border-emerald-500 bg-emerald-50 text-emerald-800 font-bold text-left rounded-2xl flex items-center justify-between";
+            const btnIndicator = btn.querySelector('.indicator-icon');
+            if (btnIndicator) {
+              btnIndicator.className = "w-6 h-6 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs";
+              btnIndicator.innerHTML = "<i data-lucide='check' class='w-4 h-4'></i>";
+            }
+          }
+        }
+
+        showQuizFeedback(false, `Incorrect. The correct answer is: ${correctAnswerString}`);
+      }
+
+      const nextBtn = document.getElementById('quiz-next-btn');
+      nextBtn.disabled = false;
+      nextBtn.className = "px-6 py-3 bg-pink-400 hover:bg-pink-500 text-white font-bold rounded-xl flex items-center gap-2 transition duration-200 transform hover:scale-103 cursor-pointer";
+
+      lucide.createIcons();
+    }
+
+    function showQuizFeedback(isCorrect, text) {
+      const banner = document.getElementById('quiz-feedback-banner');
+      banner.classList.remove('hidden');
+      if (isCorrect) {
+        banner.className = "p-4 rounded-2xl text-center font-bold text-sm bg-emerald-50 text-emerald-800 border border-emerald-100";
+      } else {
+        banner.className = "p-4 rounded-2xl text-center font-bold text-sm bg-red-50 text-red-800 border border-red-100";
+      }
+      banner.innerText = text;
+    }
+
+    function handleQuizNext() {
+      if (state.activeQuizIndex < 9) {
+        state.activeQuizIndex++;
+        renderQuizQuestion();
+        playBeep(450, 0.05);
+      } else {
+        finishQuiz();
+      }
+    }
+
+    function finishQuiz() {
+      playSoundSuccess();
+      document.getElementById('quiz-active-panel').classList.add('hidden');
+      const scorePanel = document.getElementById('quiz-score-panel');
+      scorePanel.classList.remove('hidden');
+
+      const scorePercent = Math.round((state.quizScore / 10) * 100);
+      document.getElementById('quiz-score-fraction').innerText = `${state.quizScore} / 10`;
+      document.getElementById('quiz-score-percent').innerText = `${scorePercent}%`;
+
+      let feedbackMsg = "Try again to score higher! You can master this.";
+      if (scorePercent >= 80) {
+        feedbackMsg = "Fabulous! You have completed this level with flying colors!";
+        const currentLvl = state.currentQuizLevel;
+        if (currentLvl < 5 && !state.unlockedQuizzes.includes(currentLvl + 1)) {
+          state.unlockedQuizzes.push(currentLvl + 1);
+          feedbackMsg += ` Level ${currentLvl + 1} has been unlocked!`;
+          saveState();
+        }
+      } else if (scorePercent >= 50) {
+        feedbackMsg = "Good job! A little more study and you will score 100%!";
+      }
+
+      document.getElementById('quiz-score-msg').innerText = feedbackMsg;
+    }
+
+    function restartQuiz() {
+      startQuiz(state.currentQuizLevel);
+    }
+
+    // ==============================================
+    // PROGRESS & STATISTICS DASHBOARD
+    // ==============================================
+    function renderProgressPage() {
+      const learnedCount = state.learnedWords.size;
+      const learnedPercent = Math.round((learnedCount / 50) * 100);
+      const quizzesCount = state.unlockedQuizzes.length;
+      const quizzesPercent = Math.round((quizzesCount / 5) * 100);
+      const mastery = Math.round((learnedPercent * 0.6) + (quizzesPercent * 0.4));
+
+      document.getElementById('prog-stat-learned').innerText = `${learnedCount} / 50`;
+      document.getElementById('prog-stat-quizzes').innerText = `${quizzesCount} / 5`;
+      document.getElementById('prog-stat-mastery').innerText = `${mastery}%`;
+
+      toggleAchievement(1, learnedCount >= 1);
+      toggleAchievement(2, learnedCount >= 25);
+      toggleAchievement(3, learnedCount >= 50);
+      toggleAchievement(4, state.unlockedQuizzes.includes(5));
+
+      lucide.createIcons();
+    }
+
+    function toggleAchievement(id, condition) {
+      const card = document.getElementById(`achieve-${id}`);
+      const icon = document.getElementById(`achieve-icon-${id}`);
+      if (condition) {
+        card.className = "p-4 border border-pink-200 bg-pink-50/40 rounded-2xl flex items-center gap-4 transition shadow-sm";
+        icon.className = "p-3 rounded-2xl bg-pink-100 text-pink-500 transition";
+      } else {
+        card.className = "p-4 border border-slate-100 bg-slate-50 opacity-60 rounded-2xl flex items-center gap-4 transition";
+        icon.className = "p-3 rounded-2xl bg-slate-200 text-slate-400 transition";
+      }
+    }
+
+    // ==============================================
+    // INTERACTIVE GAMES ARCADE COMPILATION
+    // ==============================================
+    function startGame(gameId) {
+      state.activeGameId = gameId;
+      state.gameScore = 0;
+      state.gameRound = 1;
+
+      document.getElementById('games-directory').classList.add('hidden');
+      document.getElementById('game-active-panel').classList.remove('hidden');
+
+      const titleEl = document.getElementById('game-title');
+      
+      switch (gameId) {
+        case 1:
+          titleEl.innerText = "Game 1: Match Visual Image";
+          setupVisualMatchRound();
+          break;
+        case 2:
+          titleEl.innerText = "Game 2: Memory Grid Match";
+          setupMemoryMatchGame();
+          break;
+        case 3:
+          titleEl.innerText = "Game 3: Guess the Clothes";
+          setupGuessClothesRound();
+          break;
+        case 4:
+          titleEl.innerText = "Game 4: Word Unscrambler";
+          setupUnscramblerRound();
+          break;
+        case 5:
+          titleEl.innerText = "Game 5: Drag & Drop Match";
+          setupDragAndDropGame();
+          break;
+        case 6:
+          titleEl.innerText = "Game 6: Definition Quiz";
+          setupDefinitionGameRound();
+          break;
+      }
+      playBeep(650, 0.1);
+    }
+
+    function exitGame() {
+      state.activeGameId = null;
+      document.getElementById('games-directory').classList.remove('hidden');
+      document.getElementById('game-active-panel').classList.add('hidden');
+      playBeep(350, 0.05);
+    }
+
+    function updateGameDashboardIndicators() {
+      document.getElementById('game-score').innerText = state.gameScore;
+      document.getElementById('game-progress').innerText = `Round ${state.gameRound} / 10`;
+    }
+
+    // --- GAME 1: MATCH VISUAL IMAGE ---
+    function setupVisualMatchRound() {
+      updateGameDashboardIndicators();
+      const playArea = document.getElementById('game-play-area');
+      playArea.innerHTML = "";
+
+      const pool = [...clothesDatabase].sort(() => Math.random() - 0.5);
+      const target = pool[0];
+      const alternatives = pool.slice(1, 4);
+      const roundWords = [target, ...alternatives].sort(() => Math.random() - 0.5);
+
+      const board = document.createElement('div');
+      board.className = "space-y-6 text-center";
+      board.innerHTML = `
+        <div class="space-y-2">
+          <p class="text-sm font-bold uppercase tracking-widest text-slate-400">Match word with correct illustration</p>
+          <h3 class="text-3xl font-extrabold text-pink-500">${target.word}</h3>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4" id="match-cards-container"></div>
+      `;
+
+      playArea.appendChild(board);
+      const container = document.getElementById('match-cards-container');
+
+      roundWords.forEach(word => {
+        const itemBtn = document.createElement('button');
+        itemBtn.className = "bg-white border-2 border-pink-100 hover:border-pink-300 p-4 rounded-3xl aspect-square flex flex-col justify-between items-center transition hover:shadow-md transform hover:-translate-y-0.5";
+        itemBtn.innerHTML = `
+          <div class="w-full flex-grow flex items-center justify-center">
+            ${generateClothingSVG(word.word, word.hue)}
+          </div>
+          <div class="text-xs uppercase font-bold text-slate-400 mt-2">Illustration</div>
+        `;
+        
+        itemBtn.onclick = () => {
+          if (word.id === target.id) {
+            playSoundCorrect();
+            state.gameScore++;
+            itemBtn.className = "bg-emerald-50 border-2 border-emerald-500 p-4 rounded-3xl aspect-square flex flex-col justify-between items-center transition";
+            speakWord(word.word);
+            handleNextGameRound(setupVisualMatchRound);
+          } else {
+            playSoundWrong();
+            itemBtn.className = "bg-red-50 border-2 border-red-500 p-4 rounded-3xl aspect-square flex flex-col justify-between items-center transition";
+          }
+        };
+
+        container.appendChild(itemBtn);
+      });
+    }
+
+    // --- GAME 2: MEMORY MATCHING GAME ---
+    function setupMemoryMatchGame() {
+      updateGameDashboardIndicators();
+      const playArea = document.getElementById('game-play-area');
+      playArea.innerHTML = "";
+
+      const pool = [...clothesDatabase].sort(() => Math.random() - 0.5).slice(0, 6); // 12 cards total
+      
+      const cards = [];
+      pool.forEach(item => {
+        cards.push({ id: item.id, type: 'image', value: item, isFlipped: false, isMatched: false });
+        cards.push({ id: item.id, type: 'text', value: item, isFlipped: false, isMatched: false });
+      });
+
+      cards.sort(() => Math.random() - 0.5);
+
+      const board = document.createElement('div');
+      board.className = "space-y-6";
+      board.innerHTML = `
+        <div class="text-center">
+          <p class="text-sm font-bold uppercase tracking-widest text-slate-400">Memory Card Matching</p>
+          <p class="text-xs text-slate-400 font-semibold mt-1">Match words with their respective illustrations</p>
+        </div>
+        <div class="grid grid-cols-3 sm:grid-cols-4 gap-4" id="memory-grid"></div>
+      `;
+      playArea.appendChild(board);
+
+      const gridContainer = document.getElementById('memory-grid');
+      let activeSelectedCards = [];
+
+      function renderMemoryCards() {
+        gridContainer.innerHTML = "";
+        cards.forEach((card, idx) => {
+          const cardEl = document.createElement('div');
+          cardEl.className = "perspective-1000 aspect-square w-full cursor-pointer";
+          
+          let cardContent = "";
+          if (card.isFlipped || card.isMatched) {
+            cardContent = card.type === 'image' 
+              ? generateClothingSVG(card.value.word, card.value.hue)
+              : `<div class="w-full h-full rounded-2xl border-2 border-sky-200 bg-sky-50/50 flex flex-col items-center justify-center p-2"><h4 class="font-extrabold text-sm sm:text-base text-sky-800 text-center">${card.value.word}</h4><span class="text-xs font-bold text-sky-500 mt-1 uppercase font-sans">${card.value.pron}</span></div>`;
+          } else {
+            cardContent = `
+              <div class="w-full h-full rounded-2xl border-2 border-rose-100 bg-rose-50/30 flex items-center justify-center hover:bg-rose-100/50 transition">
+                <div class="text-rose-400 font-bold"><i data-lucide="help-circle" class="w-8 h-8"></i></div>
+              </div>
+            `;
+          }
+
+          cardEl.innerHTML = cardContent;
+          cardEl.onclick = () => {
+            if (card.isMatched || card.isFlipped || activeSelectedCards.length >= 2) return;
+
+            card.isFlipped = true;
+            activeSelectedCards.push({ card, idx, el: cardEl });
+            playBeep(450, 0.04);
+            renderMemoryCards();
+
+            if (activeSelectedCards.length === 2) {
+              const [first, second] = activeSelectedCards;
+              if (first.card.id === second.card.id) {
+                first.card.isMatched = true;
+                second.card.isMatched = true;
+                playSoundCorrect();
+                speakWord(first.card.value.word);
+                state.gameScore += 2;
+                document.getElementById('game-score').innerText = state.gameScore;
+                activeSelectedCards = [];
+                
+                if (cards.every(c => c.isMatched)) {
+                  setTimeout(() => {
+                    playSoundSuccess();
+                    handleNextGameRound(setupMemoryMatchGame);
+                  }, 800);
+                }
+              } else {
+                playSoundWrong();
+                setTimeout(() => {
+                  first.card.isFlipped = false;
+                  second.card.isFlipped = false;
+                  activeSelectedCards = [];
+                  renderMemoryCards();
+                }, 1200);
+              }
+            }
+          };
+
+          gridContainer.appendChild(cardEl);
+        });
+        lucide.createIcons();
+      }
+
+      renderMemoryCards();
+    }
+
+    // --- GAME 3: GUESS THE CLOTHING ITEM FROM THE PICTURE ---
+    function setupGuessClothesRound() {
+      updateGameDashboardIndicators();
+      const playArea = document.getElementById('game-play-area');
+      playArea.innerHTML = "";
+
+      const pool = [...clothesDatabase].sort(() => Math.random() - 0.5);
+      const target = pool[0];
+
+      const board = document.createElement('div');
+      board.className = "space-y-6 text-center max-w-md mx-auto";
+      board.innerHTML = `
+        <p class="text-sm font-bold uppercase tracking-widest text-slate-400">Guess the correct word</p>
+        <div class="w-44 h-44 bg-white border border-pink-100 rounded-3xl mx-auto p-4 flex items-center justify-center">
+          ${generateClothingSVG(target.word, target.hue)}
+        </div>
+
+        <div class="space-y-4">
+          <input type="text" id="game-guess-input" placeholder="Type clothing name here..." class="w-full text-center p-4 border border-pink-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-pink-400 font-bold text-lg">
+          <button id="game-guess-btn" class="w-full py-4 bg-pink-400 hover:bg-pink-500 text-white font-bold rounded-2xl transition">Submit Guess</button>
+        </div>
+
+        <div id="game-guess-feedback" class="p-3 font-semibold text-sm rounded-xl hidden"></div>
+      `;
+
+      playArea.appendChild(board);
+
+      const input = document.getElementById('game-guess-input');
+      const btn = document.getElementById('game-guess-btn');
+      const feedback = document.getElementById('game-guess-feedback');
+
+      const submitAction = () => {
+        const val = input.value.trim().toLowerCase();
+        if (val === target.word.toLowerCase()) {
+          playSoundCorrect();
+          speakWord(target.word);
+          state.gameScore++;
+          feedback.className = "p-3 font-bold text-sm rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200 block";
+          feedback.innerText = "Excellent! You got it right.";
+          btn.disabled = true;
+          handleNextGameRound(setupGuessClothesRound);
+        } else {
+          playSoundWrong();
+          feedback.className = "p-3 font-bold text-sm rounded-xl bg-red-50 text-red-800 border border-red-200 block";
+          feedback.innerText = `Try again! (Hint: Starts with "${target.word.charAt(0).toUpperCase()}")`;
+        }
+      };
+
+      btn.onclick = submitAction;
+      input.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') submitAction();
+      });
+    }
+
+    // --- GAME 4: WORD UNSCRAMBLER ---
+    function setupUnscramblerRound() {
+      updateGameDashboardIndicators();
+      const playArea = document.getElementById('game-play-area');
+      playArea.innerHTML = "";
+
+      const pool = [...clothesDatabase].sort(() => Math.random() - 0.5);
+      const target = pool[0];
+
+      let scrambled = target.word;
+      while (scrambled === target.word) {
+        scrambled = target.word.split('').sort(() => Math.random() - 0.5).join('');
+      }
+
+      const board = document.createElement('div');
+      board.className = "space-y-6 text-center max-w-md mx-auto";
+      board.innerHTML = `
+        <div class="space-y-1">
+          <p class="text-sm font-bold uppercase tracking-widest text-slate-400">Word Unscrambler</p>
+          <p class="text-xs text-slate-400 font-semibold">Rearrange the letters to form the correct word</p>
+        </div>
+
+        <div class="flex items-center justify-center gap-2 flex-wrap">
+          ${scrambled.split('').map(letter => `<span class="w-12 h-12 rounded-xl bg-pink-50 text-pink-700 border-2 border-pink-100 font-extrabold text-2xl flex items-center justify-center shadow-sm uppercase">${letter}</span>`).join('')}
+        </div>
+
+        <div class="space-y-4">
+          <input type="text" id="game-unscramble-input" placeholder="Your spelling here..." class="w-full text-center p-4 border border-pink-100 rounded-2xl focus:outline-none focus:ring-2 focus:ring-pink-400 font-bold text-lg uppercase">
+          <button id="game-unscramble-btn" class="w-full py-4 bg-pink-400 hover:bg-pink-500 text-white font-bold rounded-2xl transition">Check Spelling</button>
+        </div>
+
+        <div id="game-unscramble-feedback" class="p-3 font-semibold text-sm rounded-xl hidden"></div>
+      `;
+
+      playArea.appendChild(board);
+
+      const input = document.getElementById('game-unscramble-input');
+      const btn = document.getElementById('game-unscramble-btn');
+      const feedback = document.getElementById('game-unscramble-feedback');
+
+      const checkAction = () => {
+        const val = input.value.trim().toLowerCase();
+        if (val === target.word.toLowerCase()) {
+          playSoundCorrect();
+          speakWord(target.word);
+          state.gameScore++;
+          feedback.className = "p-3 font-bold text-sm rounded-xl bg-emerald-50 text-emerald-800 border border-emerald-200 block";
+          feedback.innerText = "Wonderful spelling accuracy!";
+          btn.disabled = true;
+          handleNextGameRound(setupUnscramblerRound);
+        } else {
+          playSoundWrong();
+          feedback.className = "p-3 font-bold text-sm rounded-xl bg-red-50 text-red-800 border border-red-200 block";
+          feedback.innerText = "Wrong spelling, look at the letters carefully!";
+        }
+      };
+
+      btn.onclick = checkAction;
+      input.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') checkAction();
+      });
+    }
+
+    // --- GAME 5: DRAG AND DROP MATCH ---
+    function setupDragAndDropGame() {
+      updateGameDashboardIndicators();
+      const playArea = document.getElementById('game-play-area');
+      playArea.innerHTML = "";
+
+      const pool = [...clothesDatabase].sort(() => Math.random() - 0.5).slice(0, 3);
+      const shuffledWords = [...pool].sort(() => Math.random() - 0.5);
+
+      const board = document.createElement('div');
+      board.className = "space-y-6";
+      board.innerHTML = `
+        <div class="text-center">
+          <p class="text-sm font-bold uppercase tracking-widest text-slate-400">Interactive Match</p>
+          <p class="text-xs text-slate-400 font-semibold mt-1">Tap/Drag word labels onto the corresponding slots below</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+          ${pool.map(item => `
+            <div class="bg-white border-2 border-pink-100 rounded-3xl p-4 flex flex-col items-center space-y-4 slot-box" data-id="${item.id}">
+              <div class="w-32 h-32 flex items-center justify-center">
+                ${generateClothingSVG(item.word, item.hue)}
+              </div>
+              <div class="w-full py-4 border-2 border-dashed border-pink-100 rounded-2xl flex items-center justify-center text-pink-400 font-bold drop-zone bg-pink-50/10 transition min-h-[50px]" id="slot-${item.id}">
+                Drop Word Here
+              </div>
+            </div>
+          `).join('')}
+        </div>
+
+        <!-- draggable options -->
+        <div class="flex flex-wrap gap-3 justify-center pt-6 border-t border-pink-100/50" id="draggable-options-pool">
+          ${shuffledWords.map(item => `
+            <div draggable="true" class="px-5 py-3 bg-pink-50 border-2 border-pink-200 text-pink-600 font-extrabold rounded-2xl cursor-grab transition hover:shadow-md drag-item select-none" data-id="${item.id}">
+              ${item.word}
+            </div>
+          `).join('')}
+        </div>
+      `;
+
+      playArea.appendChild(board);
+
+      const items = document.querySelectorAll('.drag-item');
+      const dropzones = document.querySelectorAll('.drop-zone');
+
+      let draggedId = null;
+      let draggedElement = null;
+
+      items.forEach(item => {
+        item.addEventListener('dragstart', (e) => {
+          draggedId = item.getAttribute('data-id');
+          draggedElement = item;
+          e.dataTransfer.setData('text/plain', draggedId);
+        });
+
+        item.addEventListener('click', () => {
+          const activeId = item.getAttribute('data-id');
+          const correspondingSlot = document.getElementById(`slot-${activeId}`);
+          if (correspondingSlot && correspondingSlot.innerText.includes("Drop")) {
+            correspondingSlot.innerHTML = `<span class="text-emerald-700">${item.innerText}</span>`;
+            correspondingSlot.className = "w-full py-4 border-2 border-emerald-500 bg-emerald-50 rounded-2xl flex items-center justify-center font-bold text-center";
+            item.remove();
+            playSoundCorrect();
+            state.gameScore++;
+            checkDragGameWin();
+          } else {
+            playSoundWrong();
+          }
+        });
+      });
+
+      dropzones.forEach(zone => {
+        zone.addEventListener('dragover', (e) => {
+          e.preventDefault();
+        });
+
+        zone.addEventListener('drop', (e) => {
+          e.preventDefault();
+          const targetSlotId = zone.parentElement.getAttribute('data-id');
+          if (draggedId === targetSlotId) {
+            playSoundCorrect();
+            speakWord(draggedElement.innerText);
+            zone.innerHTML = `<span class="text-emerald-700">${draggedElement.innerText}</span>`;
+            zone.className = "w-full py-4 border-2 border-emerald-500 bg-emerald-50 rounded-2xl flex items-center justify-center font-bold text-center";
+            draggedElement.remove();
+            state.gameScore++;
+            checkDragGameWin();
+          } else {
+            playSoundWrong();
+          }
+        });
+      });
+
+      function checkDragGameWin() {
+        const pool = document.getElementById('draggable-options-pool');
+        if (pool.children.length === 0) {
+          setTimeout(() => {
+            playSoundSuccess();
+            handleNextGameRound(setupDragAndDropGame);
+          }, 800);
+        }
+      }
+    }
+
+    // --- GAME 6: CHOOSE CORRECT DEFINITION ---
+    function setupDefinitionGameRound() {
+      updateGameDashboardIndicators();
+      const playArea = document.getElementById('game-play-area');
+      playArea.innerHTML = "";
+
+      const pool = [...clothesDatabase].sort(() => Math.random() - 0.5);
+      const target = pool[0];
+      const alternatives = pool.slice(1, 4);
+      const choices = [target, ...alternatives].sort(() => Math.random() - 0.5);
+
+      const board = document.createElement('div');
+      board.className = "space-y-6 text-center max-w-lg mx-auto";
+      board.innerHTML = `
+        <div class="space-y-2">
+          <p class="text-sm font-bold uppercase tracking-widest text-slate-400">Definition Choice Match</p>
+          <div class="flex items-center justify-center gap-3">
+            <h3 class="text-3xl font-extrabold text-pink-500">${target.word}</h3>
+            <button id="game-speaker" class="w-10 h-10 rounded-xl bg-pink-50 text-pink-500 flex items-center justify-center hover:bg-pink-100 transition"><i data-lucide="volume-2" class="w-5 h-5"></i></button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 gap-4" id="def-choices-grid"></div>
+      `;
+
+      playArea.appendChild(board);
+      lucide.createIcons();
+
+      document.getElementById('game-speaker').onclick = () => speakWord(target.word);
+      speakWord(target.word); // Autoplay
+
+      const container = document.getElementById('def-choices-grid');
+
+      choices.forEach(item => {
+        const choiceBtn = document.createElement('button');
+        choiceBtn.className = "p-4 border-2 border-pink-100 hover:border-pink-300 bg-white rounded-2xl text-left font-bold text-slate-700 transition hover:bg-pink-50/50";
+        choiceBtn.innerHTML = `<p class="text-sm sm:text-base leading-relaxed">${item.def}</p>`;
+        
+        choiceBtn.onclick = () => {
+          if (item.id === target.id) {
+            playSoundCorrect();
+            state.gameScore++;
+            choiceBtn.className = "p-4 border-2 border-emerald-500 bg-emerald-50 rounded-2xl text-left font-bold text-emerald-800 transition";
+            handleNextGameRound(setupDefinitionGameRound);
+          } else {
+            playSoundWrong();
+            choiceBtn.className = "p-4 border-2 border-red-500 bg-red-50 rounded-2xl text-left font-bold text-red-800 transition";
+          }
+        };
+
+        container.appendChild(choiceBtn);
+      });
+    }
+
+    function handleNextGameRound(setupCallback) {
+      setTimeout(() => {
+        if (state.gameRound < 10) {
+          state.gameRound++;
+          setupCallback();
+        } else {
+          finishGame();
+        }
+      }, 1500);
+    }
+
+    // ==============================================
+    // FLOATING HOME ILLUSTRATIONS DECORATION
+    // ==============================================
+    function generateHomeFloatingDeco() {
+      const grid = document.getElementById('home-floating-grid');
+      if (!grid) return;
+      grid.innerHTML = "";
+      
+      const picks = [...clothesDatabase].sort(() => Math.random() - 0.5).slice(0, 8);
+      picks.forEach(item => {
+        const d = document.createElement('div');
+        d.className = "flex items-center justify-center opacity-70 scale-90";
+        d.innerHTML = generateClothingSVG(item.word, item.hue);
+        grid.appendChild(d);
+      });
+    }
+
+    // ==============================================
+    // INITIALIZATION BLOCK
+    // ==============================================
+    window.onload = function() {
+      loadSavedState();
+      initSpeechVoice();
+      generateHomeFloatingDeco();
+      renderDashboardStats();
+      lucide.createIcons();
+      navigateTo('home');
+    };
+  </script>
+
+</body>
+</html>
